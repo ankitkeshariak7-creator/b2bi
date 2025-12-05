@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "Wert auswählen",
+      "required": "{{value}} (erforderlich)",
+      "optional": "{{value}} (optional)",
+      "labelSuffix_required": " (erforderlich)",
+      "labelSuffix_optional": " (optional)",
+      "hidePasswordLabel": "Kennwort ausblenden",
+      "showPasswordLabel": "Kennwort anzeigen"
+    },
+    "validations": {
+      "required": "Dieses Feld ist erforderlich",
+      "minLength": "Dieses Feld sollte mindestens {{length}} Zeichen enthalten",
+      "maxLength": "Dieses Feld sollte höchstens {{length}} Zeichen enthalten",
+      "min": "Dieses Feld sollte mindestens {{value}} Werte enthalten",
+      "max": "Dieses Feld sollte höchstens {{value}} Werte enthalten",
+      "patterns": "Dieses Feld entspricht nicht dem erforderlichen Muster",
+      "patterns_EMAIL": "Dieses Feld sollte eine gültige E-Mail-Adresse enthalten",
+      "patterns_PHONE": "Dieses Feld sollte eine gültige Telefonnummer enthalten",
+      "patterns_ZIPCODE": "Dieses Feld sollte eine gültige Postleitzahl enthalten",
+      "patterns_TIME": "Dieses Feld sollte eine gültige Zeit enthalten"
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "Filtern",
+      "actions": {
+        "clearFilter": "Filter entfernen",
+        "resetFilters": "Filter zurücksetzen",
+        "applyFilters": "Filter anwenden"
+      },
+      "tooltips": {
+        "clearFilter": "Filter entfernen"
+      },
+      "titles": {
+        "filter": "Filter-Optionen"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "Vorherige Seite",
+      "forwardText": "Nächste Seite",
+      "itemText": "{{ min }}–{{ max }} Elemente",
+      "itemRangeText": "{{ min }}–{{ max }} von {{ total }} Elementen",
+      "itemsPerPageText": "Elemente pro Seite:",
+      "pageNumberText": "Seitenzahl",
+      "pageRangeText": "von {{count}} Seite",
+      "pageRangeText_other": "von {{count}} Seiten",
+      "pageText": "Seite {{ page }}"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "Optionen"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Zuweisen",
+      "save": "Speichern",
+      "cancel": "Abbrechen",
+      "add": "Hinzufügen",
+      "update": "Aktualisieren",
+      "edit": "Bearbeiten",
+      "view": "Anzeigen",
+      "viewDetails": "Weitere Details anzeigen",
+      "close": "Schließen",
+      "detail": "Details",
+      "delete": "Löschen",
+      "apply": "Anwenden",
+      "deactivate": "Inaktivieren",
+      "activate": "Aktivieren",
+      "confirm": "Bestätigen",
+      "proceed": "Fortfahren",
+      "back": "Zurück",
+      "ok": "OK",
+      "clearAll": "Alle inaktivieren",
+      "done": "Fertig",
+      "select": "Auswählen",
+      "manage": "Verwalten",
+      "remove": "Entfernen",
+      "saveAndAddMore": "Speichern und weitere hinzufügen",
+      "upload": "Hochladen",
+      "download": "Herunterladen",
+      "disable": "Deaktivieren",
+      "enable": "Aktivieren",
+      "uploadSave": "Hochladen und speichern",
+      "fileUpload": "Dateien per Drag & Drop hierhin verschieben oder zum Hochladen klicken",
+      "deleteFile": "Löschen",
+      "showInfo": "Info einblenden",
+      "hideInfo": "Info ausblenden",
+      "refresh": "Aktualisieren",
+      "resume": "Wiederaufnehmen",
+      "loadMore": "Mehr laden...",
+      "loading": "Laden...",
+      "clearFilter": "Filter entfernen",
+      "generate": "Generieren"
+    },
+    "errors": {
+      "fileSizeLimit_title": "Dateigröße überschreitet Grenzwert",
+      "fileSizeLimit_description": "Maximale Dateigröße {{maxFileSize}}. Wählen Sie eine neue Datei aus, und versuchen Sie es erneut.",
+      "invalidFileType_title": "Ungültiger Dateityp",
+      "invalidFileType_description": "{{fileName}} weist keinen gültigen Dateityp auf."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Die maximale Dateigröße beträgt {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Folgende Dateitypen werden unterstützt: {{supportedFileFormats}}.",
+      "loading": "Laden...",
+      "leavePageConfirmationSubheading": "Möchten Sie diese Seite wirklich verlassen?",
+      "leavePageConfirmationDescription": "Es gibt Änderungen, die noch nicht gespeichert wurden und verloren gehen, wenn Sie fortfahren.",
+      "sessionTimeout": "Ihre Sitzung endet in {{timeLeft}} Sekunden. Möchten Sie die Sitzung verlängern?",
+      "sessionTimeout_icon": "Benachrichtigung"
+    },
+    "form": {
+      "field_required": "Dieses Feld ist erforderlich",
+      "field_label": {
+        "required": "{{value}} (erforderlich)",
+        "optional": "{{value}} (optional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Keine Ergebnisse gefunden",
+      "message": "Versuchen Sie, Ihre Such- oder Filteroptionen anzupassen, um passende Ergebnisse zu erhalten.",
+      "reset_filters": "Suche löschen und Filter entfernen",
+      "apiError": {
+        "title": "Da stimmt etwas nicht.",
+        "description": "Es konnten keine Ergebnisse abgerufen werden. Klicken Sie auf 'Wiederholen', um es erneut zu versuchen.",
+        "retry": "Wiederholen"
+      },
+      "notAuthorized": {
+        "title": "Zugriff verweigert",
+        "description": "Sie verfügen nicht über die erforderlichen Berechtigungen zum Anzeigen dieser Seite. Wenden Sie sich an den Administrator, wenn Sie glauben, dass dies ein Versehen ist."
+      },
+      "notFound": {
+        "title": "Seite nicht gefunden",
+        "description": "Die Seite, auf die Sie zugreifen möchten, kann nicht gefunden werden."
+      },
+      "pageLoadError": {
+        "title": "Etwas ist schiefgelaufen.",
+        "description": "Beim Laden der Daten für diese Seite ist ein Fehler aufgetreten. Aktualisieren Sie die Seite, oder wenden Sie sich an den Support, wenn das Problem weiterhin auftritt.",
+        "primaryAction": "Wiederholen",
+        "secondaryAction": "Zur Startseite wechseln"
+      },
+      "errorBoundary": {
+        "title": "Etwas ist schiefgelaufen.",
+        "description": "Beim Ausführen der Aktion ist ein Fehler aufgetreten. Klicken Sie auf 'Wiederholen', oder zeigen Sie Details an, um zusätzliche Informationen zu erhalten.",
+        "primaryAction": "Wiederholen",
+        "secondaryAction": "Zur Startseite wechseln"
+      }
+    },
+    "filter-section": {
+      "filter": "Filtern",
+      "clear-filter": "Filter entfernen"
+    },
+    "ariaLabel": {
+      "close": "Schließen",
+      "sideNavigation": "Sekundäre Navigationselemente",
+      "notifications": "Benachrichtigungen",
+      "userProfile": "Benutzerprofil",
+      "userProfilePanel": "Benutzerprofilaktionen",
+      "sesstionTimeout": "Sitzung aktualisieren",
+      "autocompleteRightArrow": "Suchoptionen"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "Gruppe",
+      "total": "Gesamt",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "Tabellarische Darstellung",
+        "downloadAsCSV": "Als CSV herunterladen"
+      },
+      "toolbar": {
+        "exportAsCSV": "In CSV exportieren",
+        "exportAsJPG": "In JPG exportieren",
+        "exportAsPNG": "In PNG exportieren",
+        "zoomIn": "Vergrößern",
+        "zoomOut": "Verkleinern",
+        "resetZoom": "Zoom zurücksetzen",
+        "moreOptions": "Weitere Optionen",
+        "makeFullScreen": "Vollbildmodus aktivieren",
+        "exitFullScreen": "Vollbildmodus beenden",
+        "showAsTable": "Als Tabelle anzeigen"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "Abbrechen",
+        "items": {
+          "selected": "{{totalSelected}} Elemente ausgewählt"
+        },
+        "item": {
+          "selected": "{{totalSelected}} Element ausgewählt"
+        },
+        "selectAll": "Alle {{totalCount}} Elemente auswählen"
+      }
+    }
+  }
+}

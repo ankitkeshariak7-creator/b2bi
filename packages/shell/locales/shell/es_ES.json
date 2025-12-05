@@ -1,0 +1,227 @@
+{
+  "dashboard": "Panel",
+  "userProfile": "Perfil de usuario",
+  "login": {
+    "languageChooser": "Seleccione el idioma",
+    "welcome_message": "Bienvenido a",
+    "logIn": "Iniciar sesión",
+    "loginHelpMessage": "¿Necesita ayuda? Póngase en contacto con el administrador",
+    "passwordHelpMessage": "Iniciando sesión como {{userId}}.",
+    "notYou": "¿No es usted?",
+    "userId": "ID de usuario",
+    "continue": "Continuar",
+    "login_btn": "Iniciar sesión",
+    "forgot_id_link": "¿Ha olvidado su ID?",
+    "forgot_password_link": "¿Ha olvidado su contraseña?",
+    "remember_id": "Recordar ID",
+    "password": "Contraseña",
+    "remember_password": "Recordar contraseña",
+    "togglePasswordOn": "Mostrar contraseña",
+    "togglePasswordOff": "Ocultar contraseña",
+    "invalid_user_credentials": " ID de usuario/contraseña incorrectos. Inténtelo de nuevo",
+    "server_not_reachable": "Sin acceso al servidor"
+  },
+  "logout": {
+    "confirm_message": "¿Está seguro de que quiere cerrar la sesión?",
+    "logged_out_title": "Sesión cerrada",
+    "logout_message": "Ha cerrado la sesión en {{appName}}",
+    "relogin_message": "You can start another session by logging in",
+    "relogin_action": "Volver al inicio de sesión"
+  },
+  "breadcrumb": {
+    "overflowmenu": "Más elementos de ruta de navegación",
+    "pageNotFound": "No se encontró la página",
+    "notAuthorized": "Acceso denegado"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Asignar",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "add": "Añadir",
+      "update": "Actualizar",
+      "edit": "Editar",
+      "view": "Ver",
+      "viewDetails": "Ver más detalles",
+      "close": "Cerrar",
+      "detail": "Detalle",
+      "delete": "Suprimir",
+      "apply": "Aplicar",
+      "deactivate": "Desactivar",
+      "activate": "Activar",
+      "confirm": "Confirmar",
+      "proceed": "Continuar",
+      "clone": "Clonar",
+      "clear": "Borrar",
+      "back": "Atrás",
+      "ok": "Aceptar",
+      "clearAll": "Borrar todo",
+      "done": "Hecho",
+      "select": "Seleccionar",
+      "manage": "Gestionar",
+      "remove": "Eliminar",
+      "saveAndAddMore": "Guardar y añadir más",
+      "upload": "Cargar",
+      "download": "Descargar",
+      "disable": "Desactivar",
+      "enable": "Activar",
+      "uploadSave": "Cargar y guardar",
+      "fileUpload": "Arrastrar y soltar archivos aquí o hacer clic para cargar archivos",
+      "deleteFile": "Suprimir",
+      "showInfo": "Mostrar información",
+      "hideInfo": "Ocultar información",
+      "refresh": "Renovar",
+      "resume": "Reanudar",
+      "loadMore": "Cargar más...",
+      "loading": "Cargando...",
+      "clearFilter": "Borrar filtro",
+      "generate": "Generar",
+      "preview": "Vista previa",
+      "continue": "Continuar",
+      "confirmAndDelete": "Confirmar y eliminar"
+    },
+    "errors": {
+      "fileSizeLimit_title": "El tamaño de archivo excede el límite",
+      "fileSizeLimit_description": "{{maxFileSize}} tamaño de archivo máximo. Seleccione un nuevo archivo e inténtelo de nuevo.",
+      "invalidFileType_title": "Tipo de archivo no válido",
+      "invalidFileType_description": "'{{fileName}}' no tiene un tipo de archivo válido."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Tamaño máx. de archivo {{maxFileSize}}",
+      "fileUploadFormatDescription": "Los tipos de archivo compatibles son {supportedFileFormats}}.",
+      "loading": "Cargando",
+      "leavePageConfirmationSubheading": "¿Está seguro de que desea abandonar esta página?",
+      "leavePageConfirmationDescription": "Tiene cambios no guardados que se perderán si prosigue.",
+      "sessionTimeout": "Su sesión se cerrará en {{timeLeft}} segundos. ¿Quiere extender su sesión?",
+      "sessionTimeout_icon": "Notificación"
+    },
+    "form": {
+      "field_required": "Este campo es obligatorio",
+      "field_label": {
+        "required": "{{value}} (obligatorio)",
+        "optional": "{{value}} (opcional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Sin resultados",
+      "message": "Intente ajustar su búsqueda o las opciones de filtrado para encontrar lo que busca.",
+      "reset_filters": "Borrar la búsqueda y los filtros",
+      "apiError": {
+        "title": "Algo ha salido mal.",
+        "description": "No hemos podido recuperar resultados. Haga clic en Reintentar e inténtelo de nuevo.",
+        "retry": "Reintentar"
+      },
+      "notAuthorized": {
+        "title": "Acceso denegado",
+        "description": "No tiene los permisos necesarios para ver esta página. Póngase en contacto con su administrador si cree que esto es un error."
+      },
+      "notFound": {
+        "title": "No se encontró la página",
+        "description": "La página a la cual ha intentado acceder no se puede encontrar."
+      },
+      "pageLoadError": {
+        "title": "Algo ha salido mal",
+        "description": "Se ha producido un error al cargar los datos de esta página. Actualice o póngase en contacto con el soporte técnico si el problema persiste.",
+        "primaryAction": "Reintentar",
+        "secondaryAction": "Ir a la página inicial"
+      },
+      "errorBoundary": {
+        "title": "Algo ha salido mal",
+        "description": "Se ha producido un error al ejecutar la acción. Haga clic en Reintentar para intentarlo de nuevo o en Ver detalles para obtener más información.",
+        "primaryAction": "Reintentar",
+        "secondaryAction": "Ir a la página inicial"
+      }
+    },
+    "filter-section": {
+      "filter": "Filtrar",
+      "clear-filter": "Borrar filtros"
+    },
+    "ariaLabel": {
+      "close": "Cerrar",
+      "sideNavigation": "Elementos de navegación secundaria",
+      "notifications": "Notificaciones",
+      "userProfile": "Perfil de usuario",
+      "userProfilePanel": "Acciones del perfil de usuario",
+      "sesstionTimeout": "Actualizar sesión"
+    }
+  },
+  "errorBoundary": {
+    "viewLogs": "Ver registros",
+    "hideLogs": "Ocultar registros",
+    "message": "Mensaje:",
+    "stack": "Seguimiento:"
+  },
+  "pages": {
+    "addEdit": {
+      "pageDescription": "Todos los campos son obligatorios, salvo que se marquen como opcionales."
+    }
+  },
+  "form": {
+    "labels": {
+      "selectValue": "Seleccionar un valor",
+      "required": "{{value}} (obligatorio)",
+      "optional": "{{value}} (opcional)",
+      "labelSuffix_required": " (obligatorio)",
+      "labelSuffix_optional": " (opcional)"
+    },
+    "validations": {
+      "required": "Este campo es obligatorio",
+      "minLength": "Este campo debe tener como mínimo {{length}} caracteres",
+      "maxLength": "Este campo debe tener como máximo {{length}} caracteres",
+      "min": "Este campo debe tener un valor mín. {{value}}",
+      "max": "Este campo debe tener un valor máx. {{value}}",
+      "patterns": "Este campo no coincide con el patrón requerido",
+      "patterns_EMAIL": "Este campo debe contener un correo electrónico válido",
+      "patterns_PHONE": "Este campo debe contener un número de teléfono válido",
+      "patterns_ZIPCODE": "Este campo debe contener un código postal válido",
+      "patterns_TIME": "Este campo debe contener una hora válida"
+    }
+  },
+  "modal": {
+    "labels": {
+      "confirm": "Confirmar",
+      "warning": "Advertencia",
+      "info": "Información",
+      "error": "Error"
+    },
+    "actions": {
+      "confirm": "Confirmar",
+      "cancel": "Cancelar",
+      "close": "Cerrar",
+      "ok": "Aceptar"
+    }
+  },
+  "notification": {
+    "close_arialabel": "Cierra la notificación",
+    "statusIconDescription": "Notificación",
+    "timestamp": "Marca de tiempo [{{timestamp}}]",
+    "type": {
+      "success": "Sin errores",
+      "error": "Error",
+      "warning": "Advertencia",
+      "info": "Información"
+    }
+  },
+  "wizard": {
+    "actions": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "submit": "Enviar",
+      "close": "Cerrar",
+      "save": "Guardar",
+      "cancel": "Cancelar",
+      "saveAndClose": "Guardar y cerrar"
+    }
+  },
+  "sideNav": {
+    "menu": "Prueba de shell",
+    "feature": "Prueba de función",
+    "form": "Prueba de formulario"
+  },
+  "theme": {
+    "system": "Tema del sistema",
+    "light": "Tema claro",
+    "dark": "Tema oscuro"
+  }
+}

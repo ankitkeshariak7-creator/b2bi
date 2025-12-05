@@ -1,0 +1,44 @@
+// @use '@carbon/colors';
+//@import '@carbon/colors';
+// @import '@carbon/styles'; // TODO Causing multiple instances of styles
+
+.sfg--emptystate {
+  // height: 64vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.sfg--emptystate-secondary-action-link {
+  cursor: pointer;
+}
+
+.sfg--emptystate-page {
+  padding-inline-start: 16rem;
+  justify-content: start;
+  padding-top: 16rem;
+}
+
+.sfg--emptystate-description {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.sfg--emptystate-primary-action {
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.sfg--emptystate-show-additionalContent {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-inline-end: 16rem;
+}
+
+.sfg--emptystate-error {
+  .sfg--emptystate-image,
+  .sfg--emptystate-title {
+    color: #da1e28; // TODO :Need to use $support-error;
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "dashboard": "Dashboard",
+  "userProfile": "Benutzerprofil",
+  "login": {
+    "languageChooser": "Sprache wählen",
+    "welcome_message": "Willkommen bei",
+    "logIn": "Anmelden",
+    "loginHelpMessage": "Benötigen Sie Hilfe? Wenden Sie sich an einen Administrator.",
+    "passwordHelpMessage": "Anmelden als {{userId}}.",
+    "notYou": "Nicht Sie?",
+    "userId": "Benutzer-ID",
+    "continue": "Fortfahren",
+    "login_btn": "Anmelden",
+    "forgot_id_link": "ID vergessen?",
+    "forgot_password_link": "Kennwort vergessen?",
+    "remember_id": "ID speichern",
+    "password": "Kennwort",
+    "remember_password": "Kennwort speichern",
+    "togglePasswordOn": "Kennwort anzeigen",
+    "togglePasswordOff": "Kennwort ausblenden",
+    "invalid_user_credentials": " Ungültige Benutzer-ID / ungültiges Kennwort. Versuchen Sie es erneut.",
+    "server_not_reachable": "Server nicht erreichbar."
+  },
+  "logout": {
+    "confirm_message": "Möchten Sie sich wirklich von dieser Sitzung abmelden?",
+    "logged_out_title": "Abgemeldet",
+    "logout_message": "Sie haben sich erfolgreich bei {{appName}} abgemeldet.",
+    "relogin_message": "Sie können eine weitere Sitzung starten, indem Sie sich anmelden.",
+    "relogin_action": "Zurück zur Anmeldung"
+  },
+  "breadcrumb": {
+    "overflowmenu": "Weitere Breadcrumb-Elemente",
+    "pageNotFound": "Seite nicht gefunden",
+    "notAuthorized": "Zugriff verweigert"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Zuweisen",
+      "save": "Speichern",
+      "cancel": "Abbrechen",
+      "add": "Hinzufügen",
+      "update": "Aktualisieren",
+      "edit": "Bearbeiten",
+      "view": "Anzeigen",
+      "viewDetails": "Weitere Details anzeigen",
+      "close": "Schließen",
+      "detail": "Details",
+      "delete": "Löschen",
+      "apply": "Anwenden",
+      "deactivate": "Inaktivieren",
+      "activate": "Aktivieren",
+      "confirm": "Bestätigen",
+      "proceed": "Fortfahren",
+      "clone": "Kopieren",
+      "clear": "Löschen",
+      "back": "Zurück",
+      "ok": "OK",
+      "clearAll": "Alle inaktivieren",
+      "done": "Fertig",
+      "select": "Auswählen",
+      "manage": "Verwalten",
+      "remove": "Entfernen",
+      "saveAndAddMore": "Speichern und weitere hinzufügen",
+      "upload": "Hochladen",
+      "download": "Herunterladen",
+      "disable": "Deaktivieren",
+      "enable": "Aktivieren",
+      "uploadSave": "Hochladen und speichern",
+      "fileUpload": "Dateien per Drag & Drop hierhin verschieben oder zum Hochladen klicken",
+      "deleteFile": "Löschen",
+      "showInfo": "Info einblenden",
+      "hideInfo": "Info ausblenden",
+      "refresh": "Aktualisieren",
+      "resume": "Wiederaufnehmen",
+      "loadMore": "Mehr laden...",
+      "loading": "Laden...",
+      "clearFilter": "Filter entfernen",
+      "generate": "Generieren",
+      "preview": "Vorschau",
+      "continue": "Fortfahren",
+      "confirmAndDelete": "Bestätigen und löschen"
+    },
+    "errors": {
+      "fileSizeLimit_title": "Dateigröße überschreitet Grenzwert",
+      "fileSizeLimit_description": "Maximale Dateigröße {{maxFileSize}}. Wählen Sie eine neue Datei aus, und versuchen Sie es erneut.",
+      "invalidFileType_title": "Ungültiger Dateityp",
+      "invalidFileType_description": "{{fileName}} weist keinen gültigen Dateityp auf."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Die maximale Dateigröße beträgt {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Folgende Dateitypen werden unterstützt: {{supportedFileFormats}}.",
+      "loading": "Laden...",
+      "leavePageConfirmationSubheading": "Möchten Sie diese Seite wirklich verlassen?",
+      "leavePageConfirmationDescription": "Es gibt Änderungen, die noch nicht gespeichert wurden und verloren gehen, wenn Sie fortfahren.",
+      "sessionTimeout": "Ihre Sitzung endet in {{timeLeft}} Sekunden. Möchten Sie die Sitzung verlängern?",
+      "sessionTimeout_icon": "Benachrichtigung"
+    },
+    "form": {
+      "field_required": "Dieses Feld ist erforderlich",
+      "field_label": {
+        "required": "{{value}} (erforderlich)",
+        "optional": "{{value}} (optional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Keine Ergebnisse gefunden",
+      "message": "Versuchen Sie, Ihre Such- oder Filteroptionen anzupassen, um passende Ergebnisse zu erhalten.",
+      "reset_filters": "Suche löschen und Filter entfernen",
+      "apiError": {
+        "title": "Da stimmt etwas nicht.",
+        "description": "Es konnten keine Ergebnisse abgerufen werden. Klicken Sie auf 'Wiederholen', um es erneut zu versuchen.",
+        "retry": "Wiederholen"
+      },
+      "notAuthorized": {
+        "title": "Zugriff verweigert",
+        "description": "Sie verfügen nicht über die erforderlichen Berechtigungen zum Anzeigen dieser Seite. Wenden Sie sich an den Administrator, wenn Sie glauben, dass dies ein Versehen ist."
+      },
+      "notFound": {
+        "title": "Seite nicht gefunden",
+        "description": "Die Seite, auf die Sie zugreifen möchten, kann nicht gefunden werden."
+      },
+      "pageLoadError": {
+        "title": "Etwas ist schiefgelaufen.",
+        "description": "Beim Laden der Daten für diese Seite ist ein Fehler aufgetreten. Aktualisieren Sie die Seite, oder wenden Sie sich an den Support, wenn das Problem weiterhin auftritt.",
+        "primaryAction": "Wiederholen",
+        "secondaryAction": "Zur Startseite wechseln"
+      },
+      "errorBoundary": {
+        "title": "Etwas ist schiefgelaufen.",
+        "description": "Beim Ausführen der Aktion ist ein Fehler aufgetreten. Klicken Sie auf 'Wiederholen', oder zeigen Sie Details an, um zusätzliche Informationen zu erhalten.",
+        "primaryAction": "Wiederholen",
+        "secondaryAction": "Zur Startseite wechseln"
+      }
+    },
+    "filter-section": {
+      "filter": "Filtern",
+      "clear-filter": "Filter entfernen"
+    },
+    "ariaLabel": {
+      "close": "Schließen",
+      "sideNavigation": "Sekundäre Navigationselemente",
+      "notifications": "Benachrichtigungen",
+      "userProfile": "Benutzerprofil",
+      "userProfilePanel": "Benutzerprofilaktionen",
+      "sesstionTimeout": "Sitzung aktualisieren"
+    }
+  },
+  "errorBoundary": {
+    "viewLogs": "Protokolle anzeigen",
+    "hideLogs": "Protokolle ausblenden",
+    "message": "Nachricht:",
+    "stack": "Stacktrace:"
+  },
+  "pages": {
+    "addEdit": {
+      "pageDescription": "Alle nicht als optional markierten Felder sind erforderlich."
+    }
+  },
+  "form": {
+    "labels": {
+      "selectValue": "Wert auswählen",
+      "required": "{{value}} (erforderlich)",
+      "optional": "{{value}} (optional)",
+      "labelSuffix_required": " (erforderlich)",
+      "labelSuffix_optional": " (optional)"
+    },
+    "validations": {
+      "required": "Dieses Feld ist erforderlich",
+      "minLength": "Dieses Feld sollte mindestens {{length}} Zeichen enthalten",
+      "maxLength": "Dieses Feld sollte höchstens {{length}} Zeichen enthalten",
+      "min": "Dieses Feld sollte mindestens {{value}} Werte enthalten",
+      "max": "Dieses Feld sollte höchstens {{value}} Werte enthalten",
+      "patterns": "Dieses Feld entspricht nicht dem erforderlichen Muster",
+      "patterns_EMAIL": "Dieses Feld sollte eine gültige E-Mail-Adresse enthalten",
+      "patterns_PHONE": "Dieses Feld sollte eine gültige Telefonnummer enthalten",
+      "patterns_ZIPCODE": "Dieses Feld sollte eine gültige Postleitzahl enthalten",
+      "patterns_TIME": "Dieses Feld sollte eine gültige Zeit enthalten"
+    }
+  },
+  "modal": {
+    "labels": {
+      "confirm": "Bestätigen",
+      "warning": "Warnung",
+      "info": "Informationen",
+      "error": "Fehler"
+    },
+    "actions": {
+      "confirm": "Bestätigen",
+      "cancel": "Abbrechen",
+      "close": "Schließen",
+      "ok": "OK"
+    }
+  },
+  "notification": {
+    "close_arialabel": "Schließt die Benachrichtigung",
+    "statusIconDescription": "Benachrichtigung",
+    "timestamp": "Zeitstempel [{{timestamp}}]",
+    "type": {
+      "success": "Success",
+      "error": "Fehler",
+      "warning": "Warnung",
+      "info": "Informationen"
+    }
+  },
+  "wizard": {
+    "actions": {
+      "previous": "Vorherige",
+      "next": "Weiter",
+      "submit": "Übergeben",
+      "close": "Schließen",
+      "save": "Speichern",
+      "cancel": "Abbrechen",
+      "saveAndClose": "Speichern und schließen"
+    }
+  },
+  "sideNav": {
+    "menu": "Shell-Test",
+    "feature": "Featuretest",
+    "form": "Formulartest"
+  },
+  "theme": {
+    "system": "Systemdesign",
+    "light": "Helles Design",
+    "dark": "Dunkles Design"
+  }
+}

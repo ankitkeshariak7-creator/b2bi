@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "Selecteer een waarde",
+      "required": "{{value}} (vereist)",
+      "optional": "{{value}} (optioneel)",
+      "labelSuffix_required": " (vereist)",
+      "labelSuffix_optional": " (optioneel)",
+      "hidePasswordLabel": "Wachtwoord verbergen",
+      "showPasswordLabel": "Wachtwoord tonen"
+    },
+    "validations": {
+      "required": "Dit veld is vereist",
+      "minLength": "Dit veld moet minimaal {{length}} tekens bevatten",
+      "maxLength": "Dit veld moet maximaal {{length}} tekens bevatten",
+      "min": "Dit veld moet minimaal de waarde {{value}} hebben",
+      "max": "Dit veld moet maximaal de waarde {{value}} hebben",
+      "patterns": "Dit veld komt niet overeen met het vereiste patroon",
+      "patterns_EMAIL": "Dit veld moet een geldig e-mailadres hebben",
+      "patterns_PHONE": "Dit veld moet een geldig telefoonnummer hebben",
+      "patterns_ZIPCODE": "Dit veld moet een geldige postcode hebben",
+      "patterns_TIME": "Dit veld moet een geldige tijd hebben"
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "Filteren",
+      "actions": {
+        "clearFilter": "Filter wissen",
+        "resetFilters": "Filters resetten",
+        "applyFilters": "Filters toepassen"
+      },
+      "tooltips": {
+        "clearFilter": "Filter wissen"
+      },
+      "titles": {
+        "filter": "Filteropties"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "Vorige pagina",
+      "forwardText": "Volgende pagina",
+      "itemText": "{{ min }}– {{ max }} items",
+      "itemRangeText": "{{ min }}– {{ max }} van {{ total }} items",
+      "itemsPerPageText": "Items per pagina:",
+      "pageNumberText": "Paginanummer",
+      "pageRangeText": "van {{count}} pagina",
+      "pageRangeText_other": "van {{count}} pagina's",
+      "pageText": "pagina {{ page }}"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "Opties"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Toewijzen",
+      "save": "Opslaan",
+      "cancel": "Annuleren",
+      "add": "Toevoegen",
+      "update": "Bijwerken",
+      "edit": "Bewerken",
+      "view": "Bekijken",
+      "viewDetails": "Meer details bekijken",
+      "close": "Sluiten",
+      "detail": "Detail",
+      "delete": "Wissen",
+      "apply": "Toepassen",
+      "deactivate": "Deactiveren",
+      "activate": "Activeren",
+      "confirm": "Bevestigen",
+      "proceed": "Doorgaan",
+      "back": "Terug",
+      "ok": "OK",
+      "clearAll": "Alles leegmaken",
+      "done": "Gereed",
+      "select": "Selecteren",
+      "manage": "Beheren",
+      "remove": "Verwijderen",
+      "saveAndAddMore": "Opslaan en meer toevoegen",
+      "upload": "Uploaden",
+      "download": "Downloaden",
+      "disable": "Uitschakelen",
+      "enable": "Inschakelen",
+      "uploadSave": "Uploaden en opslaan",
+      "fileUpload": "Zet bestanden hier neer of klik om te uploaden",
+      "deleteFile": "Wissen",
+      "showInfo": "Informatie weergeven",
+      "hideInfo": "Informatie verbergen",
+      "refresh": "Vernieuwen",
+      "resume": "Hervatten",
+      "loadMore": "Meer laden...",
+      "loading": "Wordt geladen...",
+      "clearFilter": "Filter wissen",
+      "generate": "Genereren"
+    },
+    "errors": {
+      "fileSizeLimit_title": "Bestandsgrootte overschrijdt de limiet",
+      "fileSizeLimit_description": "{{maxFileSize}} max. bestandsomvang. Selecteer een nieuw bestand en probeer het opnieuw.",
+      "invalidFileType_title": "Ongeldig bestandstype",
+      "invalidFileType_description": "'{{fileName}}' heeft geen geldig bestandstype."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Maximale bestandsgrootte is {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Ondersteunde bestandstypen zijn {{supportedFileFormats}}.",
+      "loading": "Wordt geladen",
+      "leavePageConfirmationSubheading": "Weet u zeker dat u deze pagina wilt verlaten?",
+      "leavePageConfirmationDescription": "U hebt niet-opgeslagen wijzigingen die verloren gaan als u doorgaat.",
+      "sessionTimeout": "Uw sessie eindigt over {{timeLeft}} seconden. Wilt u uw sessie verlengen?",
+      "sessionTimeout_icon": "Melding"
+    },
+    "form": {
+      "field_required": "Dit veld is vereist",
+      "field_label": {
+        "required": "{{value}} (vereist)",
+        "optional": "{{value}} (optioneel)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Geen resultaten gevonden",
+      "message": "Probeer uw zoek- of filteropties aan te passen om te vinden wat u zoekt.",
+      "reset_filters": "Zoekopdracht en filters wissen",
+      "apiError": {
+        "title": "Er is iets mis",
+        "description": "We konden de resultaten niet ophalen. Klik op Opnieuw proberen om het opnieuw te proberen.",
+        "retry": "Opnieuw proberen"
+      },
+      "notAuthorized": {
+        "title": "Toegang geweigerd",
+        "description": "U hebt niet de benodigde rechten om deze pagina te bekijken. Neem contact op met uw systeembeheerder, als u denkt dat dit een fout is."
+      },
+      "notFound": {
+        "title": "Pagina niet gevonden",
+        "description": "De pagina die u probeert te openen, kan niet worden gevonden."
+      },
+      "pageLoadError": {
+        "title": "Er is iets misgegaan",
+        "description": "Er is een fout opgetreden tijdens het laden van de gegevens voor deze pagina. Klik op Vernieuwen of neem contact op met Ondersteuning, als het probleem blijft bestaan.",
+        "primaryAction": "Opnieuw proberen",
+        "secondaryAction": "Ga naar de startpagina"
+      },
+      "errorBoundary": {
+        "title": "Er is iets misgegaan",
+        "description": "Er is een fout opgetreden bij het uitvoeren van de actie. Klik op Opnieuw proberen of bekijk de bijzonderheden om aanvullende informatie te zien.",
+        "primaryAction": "Opnieuw proberen",
+        "secondaryAction": "Ga naar de startpagina"
+      }
+    },
+    "filter-section": {
+      "filter": "Filteren",
+      "clear-filter": "Filters wissen"
+    },
+    "ariaLabel": {
+      "close": "Sluiten",
+      "sideNavigation": "Secundaire navigatie-items",
+      "notifications": "Meldingen",
+      "userProfile": "Gebruikersprofiel",
+      "userProfilePanel": "Acties voor gebruikersprofiel",
+      "sesstionTimeout": "Sessie vernieuwen",
+      "autocompleteRightArrow": "Zoekopties"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "Groep",
+      "total": "Totaal",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "Weergave in tabelvorm",
+        "downloadAsCSV": "Downloaden als CSV"
+      },
+      "toolbar": {
+        "exportAsCSV": "Exporteren naar CSV",
+        "exportAsJPG": "Exporteren naar JPG",
+        "exportAsPNG": "Exporteren naar PNG",
+        "zoomIn": "Vergroten",
+        "zoomOut": "Verkleinen",
+        "resetZoom": "Zoom resetten",
+        "moreOptions": "Meer opties",
+        "makeFullScreen": "Volledig scherm maken",
+        "exitFullScreen": "Volledig scherm verlaten",
+        "showAsTable": "Als tabel tonen"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "Annuleren",
+        "items": {
+          "selected": "{{totalSelected}} items geselecteerd"
+        },
+        "item": {
+          "selected": "{{totalSelected}} item geselecteerd"
+        },
+        "selectAll": "Selecteer alle {{totalCount}} items"
+      }
+    }
+  }
+}

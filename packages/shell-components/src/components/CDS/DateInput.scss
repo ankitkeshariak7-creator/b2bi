@@ -1,0 +1,17 @@
+.cds--dateinput {
+  .cds--date-picker {
+    width: 100%;
+    .cds--date-picker-container {
+      width: inherit;
+      .cds--date-picker-input__wrapper {
+        width: inherit;
+        span {
+          width: inherit;
+          input {
+            width: inherit;
+          }
+        }
+      }
+    }
+  }
+}

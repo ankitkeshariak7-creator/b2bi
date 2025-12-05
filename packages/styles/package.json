@@ -1,0 +1,17 @@
+{
+  "name": "@b2bi/styles",
+  "version": "1.1.0",
+  "description": "Common Styles across B2Bi apps",
+  "main": "index.js",
+  "author": "Pradeep Kariyappa",
+  "license": "UNLICENSED",
+  "private": false,
+  "scripts": {
+    "publish-pkg": "yarn publish",
+    "unpublish": "npm unpublish --force",
+    "pack-move": "yarn pack && mv *.tgz ../../output/b2bi-styles.tgz"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  }
+}

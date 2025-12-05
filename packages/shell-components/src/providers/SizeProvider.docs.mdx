@@ -1,0 +1,47 @@
+import { Meta, Story, Preview, Props, ArgsTable } from '@storybook/addon-docs';
+import { SizeProvider, useSize } from './size';
+import { Button } from '@carbon/react';
+
+<Meta title="Providers/SizeProvider" component={SizeProvider} />
+
+# SizeProvider
+
+The `SizeProvider` is a React context provider that manages size settings across the application.
+
+## Usage
+
+### Importing the Provider
+
+To use the `SizeProvider`, wrap it around the components that need access to the size context:
+
+```jsx
+import { SizeProvider } from '@b2bi/components';
+
+function App() {
+  return (
+    <SizeProvider>
+      <YourComponent />
+    </SizeProvider>
+  );
+}
+```
+```
+### Stories
+Below is a live example of the SizeProvider in action:
+
+<Preview> <Story id="providers-sizeprovider--default" /> </Preview>
+
+## Props
+Props for SizeProvider
+
+<Props of={SizeProvider} />
+
+```
+
+
+
+
+
+## Props
+
+<ArgsTable of={SizeProvider} />

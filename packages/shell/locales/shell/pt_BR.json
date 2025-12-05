@@ -1,0 +1,227 @@
+{
+  "dashboard": "Painel",
+  "userProfile": "Perfil do usuário",
+  "login": {
+    "languageChooser": "Escolha o idioma",
+    "welcome_message": "Bem-vindo a",
+    "logIn": "Efetuar login",
+    "loginHelpMessage": "Precisa de ajuda? Entre em Contato com o Administrador",
+    "passwordHelpMessage": "Efetuando login como {{userId}}.",
+    "notYou": "Não é você?",
+    "userId": "Id do usuário",
+    "continue": "Continuar",
+    "login_btn": "Efetuar login",
+    "forgot_id_link": "Esqueceu o ID?",
+    "forgot_password_link": "Esqueceu a senha?",
+    "remember_id": "Lembrar ID",
+    "password": "Senha",
+    "remember_password": "Lembrar senha",
+    "togglePasswordOn": "Mostrar a senha",
+    "togglePasswordOff": "Esconder a senha",
+    "invalid_user_credentials": " ID de Usuário/Senha Inválidos. Tente novamente",
+    "server_not_reachable": "Não é possível se conectar com o servidor"
+  },
+  "logout": {
+    "confirm_message": "Tem certeza de que deseja fazer logout desta sessão?",
+    "logged_out_title": "Logout efetuado",
+    "logout_message": "Você fez logout com sucesso de {{appName}}",
+    "relogin_message": "Para iniciar outra sessão, faça login",
+    "relogin_action": "Voltar para o login"
+  },
+  "breadcrumb": {
+    "overflowmenu": "Mais itens do caminho de navegação",
+    "pageNotFound": "Página Não Localizada",
+    "notAuthorized": "Acesso negado"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Designar",
+      "save": "Salvar",
+      "cancel": "Cancelar",
+      "add": "Incluir",
+      "update": "Atualizar",
+      "edit": "Editar",
+      "view": "Visualizar",
+      "viewDetails": "Visualizar mais detalhes",
+      "close": "Fechar",
+      "detail": "Detalhe",
+      "delete": "Excluir",
+      "apply": "Aplicar",
+      "deactivate": "Desativar",
+      "activate": "Ativar",
+      "confirm": "Confirmar",
+      "proceed": "Continuar",
+      "clone": "Clonar",
+      "clear": "Limpar",
+      "back": "Retornar",
+      "ok": "OK",
+      "clearAll": "Limpar Todos",
+      "done": "Concluído",
+      "select": "Selecionar",
+      "manage": "Gerenciar",
+      "remove": "Remover",
+      "saveAndAddMore": "Salvar e adicionar mais",
+      "upload": "Fazer upload",
+      "download": "Fazer o download",
+      "disable": "Desativar",
+      "enable": "Ativar",
+      "uploadSave": "Carregar e salvar",
+      "fileUpload": "Arraste e solte arquivos aqui ou clique para carregar",
+      "deleteFile": "Excluir",
+      "showInfo": "Mostrar info",
+      "hideInfo": "Ocultar info",
+      "refresh": "Atualizar",
+      "resume": "Retornar",
+      "loadMore": "Carregar mais...",
+      "loading": "Carregando...",
+      "clearFilter": "Limpar filtro",
+      "generate": "Gerar",
+      "preview": "Visualização",
+      "continue": "Continuar",
+      "confirmAndDelete": "Confirmar e Excluir"
+    },
+    "errors": {
+      "fileSizeLimit_title": "O tamanho do arquivo excede o limite",
+      "fileSizeLimit_description": "Tamanho máximo de arquivo {{maxFileSize}}. Selecione um novo arquivo e tente de novo.",
+      "invalidFileType_title": "Tipo de arquivo inválido",
+      "invalidFileType_description": "'{{fileName}}' não tem um tipo de arquivo válido."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "O tamanho máx. do arquivo é {{maxFileSize}}.Q",
+      "fileUploadFormatDescription": "Os tipos de arquivo aceitos são {{supportedFileFormats}}.",
+      "loading": "Carregando",
+      "leavePageConfirmationSubheading": "Tem certeza de que deseja sair desta página?",
+      "leavePageConfirmationDescription": "Você tem alterações não salvas que serão perdidas se você prosseguir!",
+      "sessionTimeout": "Sua sessão vai terminar em {{timeLeft}} segundos. Deseja estender a sua sessão?",
+      "sessionTimeout_icon": "Notificação"
+    },
+    "form": {
+      "field_required": "Este campo é obrigatório.",
+      "field_label": {
+        "required": "{{value}} (obrigatório)",
+        "optional": "{{value}} (opcional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Nenhum resultado encontrado",
+      "message": "Tente ajustar sua pesquisa ou as opções de filtro para encontrar o que deseja.",
+      "reset_filters": "Limpar pesquisa e filtros",
+      "apiError": {
+        "title": "Algo deu errado",
+        "description": "Não conseguimos buscar resultados. Clique em Repetir para tentar novamente.",
+        "retry": "Repetir"
+      },
+      "notAuthorized": {
+        "title": "Acesso negado",
+        "description": "Você não tem as permissões necessárias para visualizar esta página. Contate o seu administrador se acreditar que isso é um erro."
+      },
+      "notFound": {
+        "title": "Página não localizada",
+        "description": "A página que você está tentando acessar não pode ser localizada."
+      },
+      "pageLoadError": {
+        "title": "Algo deu errado",
+        "description": "Ocorreu um erro ao carregar os dados para esta página. Atualize a página ou contate o suporte se o problema persistir.",
+        "primaryAction": "Repetir",
+        "secondaryAction": "Ir para página inicial"
+      },
+      "errorBoundary": {
+        "title": "Algo deu errado",
+        "description": "Ocorreu um erro ao executar a ação. Clique em Repetir para tentar novamente ou Ver detalhes para ver mais informações.",
+        "primaryAction": "Repetir",
+        "secondaryAction": "Ir para página inicial"
+      }
+    },
+    "filter-section": {
+      "filter": "Filtrar",
+      "clear-filter": "Limpar filtros"
+    },
+    "ariaLabel": {
+      "close": "Fechar",
+      "sideNavigation": "Itens secundários de navegação",
+      "notifications": "Notificações",
+      "userProfile": "Perfil do usuário",
+      "userProfilePanel": "Ações do perfil do usuário",
+      "sesstionTimeout": "Atualizar sessão"
+    }
+  },
+  "errorBoundary": {
+    "viewLogs": "Visualizar logs",
+    "hideLogs": "Ocultar logs",
+    "message": "Mensagem:",
+    "stack": "Rastreamento de pilha:"
+  },
+  "pages": {
+    "addEdit": {
+      "pageDescription": "Todos os campos são obrigatórios, a menos que marcados como opcional."
+    }
+  },
+  "form": {
+    "labels": {
+      "selectValue": "Selecione um valor",
+      "required": "{{value}} (obrigatório)",
+      "optional": "{{value}} (opcional)",
+      "labelSuffix_required": " (obrigatório)",
+      "labelSuffix_optional": " (opcional)"
+    },
+    "validations": {
+      "required": "Este campo é obrigatório.",
+      "minLength": "Este campo deve ser no mínimo {{length}} caracteres",
+      "maxLength": "Este campo deve ser no máximo {{length}} caracteres",
+      "min": "Este campo deve ter um valor mín. de {{value}}",
+      "max": "Este campo deve ter um valor máx. de {{value}}",
+      "patterns": "Este campo não corresponde ao padrão requerido",
+      "patterns_EMAIL": "Este campo deve ter um e-mail válido",
+      "patterns_PHONE": "Este campo deve ter um número de telefone válido",
+      "patterns_ZIPCODE": "Este campo deve ter um código postal válido",
+      "patterns_TIME": "Este campo deve ter uma hora válida"
+    }
+  },
+  "modal": {
+    "labels": {
+      "confirm": "Confirmar",
+      "warning": "Aviso",
+      "info": "Informações",
+      "error": "Erro"
+    },
+    "actions": {
+      "confirm": "Confirmar",
+      "cancel": "Cancelar",
+      "close": "Fechar",
+      "ok": "OK"
+    }
+  },
+  "notification": {
+    "close_arialabel": "Fecha notificação",
+    "statusIconDescription": "Notificação",
+    "timestamp": "Carimbo de data/hora [{{timestamp}}]",
+    "type": {
+      "success": "Sucesso",
+      "error": "Erro",
+      "warning": "Aviso",
+      "info": "Informações"
+    }
+  },
+  "wizard": {
+    "actions": {
+      "previous": "Anterior",
+      "next": "Avançar",
+      "submit": "Enviar",
+      "close": "Fechar",
+      "save": "Salvar",
+      "cancel": "Cancelar",
+      "saveAndClose": "Salvar e fechar"
+    }
+  },
+  "sideNav": {
+    "menu": "Teste do Shell",
+    "feature": "Teste de recurso",
+    "form": "Teste de formulário"
+  },
+  "theme": {
+    "system": "Tema do Sistema",
+    "light": "Tema Claro",
+    "dark": "Tema Escuro"
+  }
+}

@@ -1,0 +1,34 @@
+@use '@carbon/react/scss/spacing' as *;
+
+.sfg--table-5-rows {
+  height: ((3+5) * $spacing-09) + $spacing-01 !important;
+}
+
+.sfg--table-empty-state-error {
+  color: #da1e28;
+}
+
+.cds--data-table-content {
+  height: 100%;
+}
+
+.has-emptystate {
+  .cds--data-table-content {
+    height: auto !important;
+  }
+}
+
+.cds--tab-content .cds--data-table-container {
+  margin: 0px !important;
+
+  .cds--data-table-content {
+    height: 100%;
+  }
+}
+
+
+.sfg--table--title--section {
+    background-color: $white-0;
+    margin: 0rem 1rem;
+    padding: 1rem;
+  }

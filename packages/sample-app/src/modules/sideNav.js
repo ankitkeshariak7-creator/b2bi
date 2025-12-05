@@ -1,0 +1,5 @@
+
+
+const sideNavConfig = [];
+
+export { sideNavConfig };

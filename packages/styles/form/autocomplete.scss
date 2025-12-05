@@ -1,0 +1,34 @@
+.cds--autocomplete {
+  .cds--autocomplete-enter-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .cds--list-box__menu-item[disabled] {
+    // background-color: $gray-10;
+    .cds--list-box__menu-item__option {
+      cursor: pointer;
+      .cds--checkbox-wrapper {
+        cursor: pointer;
+        .cds--checkbox-label {
+          cursor: pointer;
+        }
+        .cds--checkbox-label::before {
+          border: 0px;
+        }
+      }
+    }
+
+    .sfg--autocomplete--load-more {
+      cursor: pointer;
+      color: var(--cds-button-primary, #0f62fe);
+      .cds--inline-loading {
+        min-block-size: unset;
+
+        .cds--inline-loading__text {
+          color: var(--cds-text-secondary, #525252);
+          font-size: 100%;
+        }
+      }
+    }
+  }
+}

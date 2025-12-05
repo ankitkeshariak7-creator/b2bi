@@ -1,0 +1,12 @@
+.cds--timeinput {
+  width: 100%;
+  .cds--time-picker__input {
+    width: 50%;
+  }
+  .cds--time-picker__select {
+    width: 50%;
+    .cds--select-input {
+      width: 100%;
+    }
+  }
+}

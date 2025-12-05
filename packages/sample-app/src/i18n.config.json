@@ -1,0 +1,69 @@
+{
+  "ns": [
+    { "namespace": "app-side-nav", "init": true, "virtual": true },
+    { "namespace": "shell", "packageName": "@b2bi/shell", "init": true },
+    { "namespace": "components", "packageName": "@b2bi/components", "init": true },
+    { "namespace": "sample", "init": true }
+  ],
+  "defaultNS": "sample",
+  "supportedLocales": [
+    {
+      "code": "ar",
+      "displayText": "Arabic"
+    },
+    {
+      "code": "nl",
+      "displayText": "Dutch / Nederlands"
+    },
+    {
+      "code": "en",
+      "displayText": "English / English"
+    },
+    {
+      "code": "fr",
+      "displayText": "French / Français"
+    },
+    {
+      "code": "de",
+      "displayText": "German / Deutsch"
+    },
+    {
+      "code": "it",
+      "displayText": "Italian / Italiano"
+    },
+    {
+      "code": "ja",
+      "displayText": "Japanese / 日本語"
+    },
+    {
+      "code": "ko",
+      "displayText": "Korean / 한국어"
+    },
+    {
+      "code": "pt-br",
+      "displayText": "Portuguese / Português do Brasil"
+    },
+    {
+      "code": "zh",
+      "displayText": "Simplified Chinese / 简体中文"
+    },
+    {
+      "code": "es",
+      "displayText": "Spanish / Español"
+    },
+    {
+      "code": "xx",
+      "displayText": "Use Client Application Settings"
+    },
+    {
+      "code": "zh-tw",
+      "displayText": "Traditional Chinese / 繁體中文"
+    },
+    {
+      "code": "tr",
+      "displayText": "Turkish"
+    }
+  ],
+  "supportedLngs": ["de_DE", "zh_Hans", "zh_Hant", "en_US", "es_ES", "fr_FR", "it_IT", "ja_JP", "ko", "nl_NL", "pt_BR", "tr_TR", "tt_US"],
+  "locales": ["en_US"]
+}

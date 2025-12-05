@@ -1,0 +1,39 @@
+{
+  "name": "@b2bi/ui-lib",
+  "version": "1.1.0",
+  "description": "React unit test lib for B2Bi Apps",
+  "main": "index.js",
+  "author": "Pradeep Kariyappa",
+  "license": "UNLICENSED",
+  "private": false,
+  "dependencies": {
+    "@carbon/pictograms-react": "^11.84.0",
+    "@carbon/react": "^1.93.0",
+    "axios": "^1.12.2",
+    "i18next": "^24.2.3",
+    "i18next-browser-languagedetector": "^8.2.0",
+    "i18next-http-backend": "^3.0.2",
+    "moment": "^2.30.1",
+    "moment-timezone": "^0.6.0",
+    "oidc-react": "^3.4.1",
+    "react": "^18.3.1",
+    "react-abstract-autocomplete": "^2.0.4",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.62.0",
+    "react-i18next": "^15.6.1",
+    "react-moment": "^1.1.3",
+    "react-router-dom": "^6.30.1",
+    "use-react-router-breadcrumbs": "^4.0.1",
+    "web-vitals": "^4.2.4"
+  },
+  "resolutions": {
+    "lodash": "^4.17.21"
+  },
+  "scripts": {
+    "publish-pkg": "yarn publish",
+    "pack-move": "yarn pack && mv *.tgz ../../output/b2bi-ui-lib.tgz"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@b2bi/shell-bdd",
+  "version": "1.1.0",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^20.19.11",
+    "cucumber-html-reporter": "^7.2.0"
+  },
+  "scripts": {
+    "test": "cucumber-js test --tags \"(not (@Ignore or @ignore))\" ",
+    "test-current": "cucumber-js --tags \"(@current and (not (@Ignore or @ignore)))\" -f summary -f json:test/report/cucumber_report.json",
+    "test-report": "node bdd/reporter.js",
+    "publish-pkg": "yarn publish",
+    "pack-move": "yarn pack && mv *.tgz ../../output/b2bi-shell-bdd.tgz"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  }
+}

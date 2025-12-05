@@ -1,0 +1,21 @@
+{
+  "name": "@b2bi/unit-test-lib",
+  "version": "1.1.0",
+  "description": "React unit test lib for B2Bi Apps",
+  "main": "index.js",
+  "author": "Pradeep Kariyappa",
+  "license": "UNLICENSED",
+  "private": false,
+  "dependencies": {
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^14.3.1",
+    "@testing-library/user-event": "^14.6.1"
+  },
+  "scripts": {
+    "publish-pkg": "yarn publish",
+    "pack-move": "yarn pack && mv *.tgz ../../output/b2bi-unit-test-lib.tgz"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  }
+}

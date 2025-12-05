@@ -1,0 +1,56 @@
+/********************* Page ************************************************/
+
+.page-header-container {
+  //padding: 1rem;
+  .cds--data-table-header {
+    padding-top: 0px;
+  }
+}
+
+.page-content {
+  .page-header-container {
+    display: flex;
+    justify-content: space-between;
+    //padding: 1rem;
+    .cds--data-table-header {
+      padding-top: 0px;
+      background-color: inherit;
+    }
+
+    .b2bi--page-header--actions {
+      .cds--btn{
+        //margin-inline-start: 1rem;
+        margin-inline-end:1rem;
+      }
+    }
+  }
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  .sfg--page-body {
+    flex-grow: 1;
+  }
+}
+
+.page-notification-container:not(:empty) {
+  padding: 1rem;
+  padding-top: 0px;
+}
+.sfg--page-notification {
+  max-width: 100%;
+}
+
+.page-content.page-type-details {
+  .sfg--page-details-container {
+    background: var(--cds-layer);
+    margin: $spacing-05;
+    margin-bottom: $spacing-07;
+  }
+  .sfg--grid--form {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+}
+
+/********************* Page ************************************************/

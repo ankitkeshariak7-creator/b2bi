@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "选择值",
+      "required": "{{value}}（必填）",
+      "optional": "{{value}}（可选）",
+      "labelSuffix_required": " （必填）",
+      "labelSuffix_optional": " （可选）",
+      "hidePasswordLabel": "隐藏密码",
+      "showPasswordLabel": "显示密码"
+    },
+    "validations": {
+      "required": "此字段为必填字段",
+      "minLength": "此字段至少需要 {{length}} 个字符",
+      "maxLength": "此字段最多允许 {{length}} 个字符",
+      "min": "此字段的最小值为 {{value}}",
+      "max": "此字段的最大值为 {{value}}",
+      "patterns": "此字段的格式不符合要求",
+      "patterns_EMAIL": "请输入有效的电子邮箱",
+      "patterns_PHONE": "请输入有效的电话号码",
+      "patterns_ZIPCODE": "请输入有效的邮政编码",
+      "patterns_TIME": "请输入有效的时间"
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "过滤器",
+      "actions": {
+        "clearFilter": "清除过滤器",
+        "resetFilters": "重置过滤器",
+        "applyFilters": "应用过滤器"
+      },
+      "tooltips": {
+        "clearFilter": "清除过滤器"
+      },
+      "titles": {
+        "filter": "过滤器选项"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "上一页",
+      "forwardText": "下一页",
+      "itemText": "{{ min }}–{{ max }} 项",
+      "itemRangeText": "{{ min }}–{{ max }}/{{ total }} 项",
+      "itemsPerPageText": "每页的项数：",
+      "pageNumberText": "页码",
+      "pageRangeText": "共 {{count}} 页",
+      "pageRangeText_other": "共 {{count}} 页",
+      "pageText": "第 {{ page }} 页"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "选项"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "分配",
+      "save": "保存",
+      "cancel": "取消",
+      "add": "添加",
+      "update": "更新",
+      "edit": "编辑",
+      "view": "查看",
+      "viewDetails": "查看更多详细信息",
+      "close": "关闭",
+      "detail": "详细信息",
+      "delete": "删除",
+      "apply": "应用",
+      "deactivate": "取消激活",
+      "activate": "激活",
+      "confirm": "确认",
+      "proceed": "继续",
+      "back": "后退",
+      "ok": "确定",
+      "clearAll": "全部清除",
+      "done": "完成",
+      "select": "选择",
+      "manage": "管理",
+      "remove": "除去",
+      "saveAndAddMore": "保存并继续添加",
+      "upload": "上载",
+      "download": "下载",
+      "disable": "禁用",
+      "enable": "启用",
+      "uploadSave": "上传并保存",
+      "fileUpload": "将文件拖到此处，或点击上传",
+      "deleteFile": "删除",
+      "showInfo": "显示信息",
+      "hideInfo": "隐藏信息",
+      "refresh": "刷新",
+      "resume": "恢复",
+      "loadMore": "加载更多…",
+      "loading": "正在加载...",
+      "clearFilter": "清除过滤器",
+      "generate": "生成"
+    },
+    "errors": {
+      "fileSizeLimit_title": "文件大小超出限制",
+      "fileSizeLimit_description": "最大文件尺寸为 {{maxFileSize}}。请选择新文件后重试。",
+      "invalidFileType_title": "文件类型无效",
+      "invalidFileType_description": "“{{fileName}}”的文件类型无效"
+    },
+    "messages": {
+      "fileUploadSizeDescription": "最大文件大小为 {{maxFileSize}}。Q",
+      "fileUploadFormatDescription": "支持的文件类型为 {{supportedFileFormats}}。",
+      "loading": "正在加载",
+      "leavePageConfirmationSubheading": "确定要离开此页面吗？",
+      "leavePageConfirmationDescription": "当前有未保存的更改，继续操作会丢失这些更改！",
+      "sessionTimeout": "您的会话将在 {{timeLeft}} 秒后终止。是否要延长会话时间？",
+      "sessionTimeout_icon": "通知"
+    },
+    "form": {
+      "field_required": "此字段为必填字段",
+      "field_label": {
+        "required": "{{value}}（必填）",
+        "optional": "{{value}}（可选）"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "未找到结果",
+      "message": "请尝试调整搜索或过滤器选项以查找所需内容。",
+      "reset_filters": "消除搜索和过滤器",
+      "apiError": {
+        "title": "出错了",
+        "description": "无法获取结果。点击“重试”以再次尝试。",
+        "retry": "重试"
+      },
+      "notAuthorized": {
+        "title": "拒绝访问",
+        "description": "您没有查看此页面的必要权限。若您认为这是个错误，请联系您的系统管理员。"
+      },
+      "notFound": {
+        "title": "未找到页面",
+        "description": "无法找到您要访问的页面。"
+      },
+      "pageLoadError": {
+        "title": "出错了",
+        "description": "加载此页面数据时发生错误。如果问题仍然存在，请刷新或联系技术支持。",
+        "primaryAction": "重试",
+        "secondaryAction": "前往主页"
+      },
+      "errorBoundary": {
+        "title": "出错了",
+        "description": "执行操作时发生错误。点击“重试”以再次尝试，或查看详情以获取更多信息。",
+        "primaryAction": "重试",
+        "secondaryAction": "前往主页"
+      }
+    },
+    "filter-section": {
+      "filter": "过滤器",
+      "clear-filter": "清除过滤器"
+    },
+    "ariaLabel": {
+      "close": "关闭",
+      "sideNavigation": "辅助导航项",
+      "notifications": "通知",
+      "userProfile": "用户个人档案",
+      "userProfilePanel": "用户个人档案操作",
+      "sesstionTimeout": "刷新会话",
+      "autocompleteRightArrow": "搜索选项"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "组",
+      "total": "总计",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "表格表示",
+        "downloadAsCSV": "下载为 CSV"
+      },
+      "toolbar": {
+        "exportAsCSV": "导出为 CSV",
+        "exportAsJPG": "导出为 JPG",
+        "exportAsPNG": "导出为 PNG",
+        "zoomIn": "放大",
+        "zoomOut": "缩小",
+        "resetZoom": "重置缩放",
+        "moreOptions": "更多选项",
+        "makeFullScreen": "全屏显示",
+        "exitFullScreen": "退出全屏",
+        "showAsTable": "以表格形式显示"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "取消",
+        "items": {
+          "selected": "已选择 {{totalSelected}} 项"
+        },
+        "item": {
+          "selected": "已选择 {{totalSelected}} 项"
+        },
+        "selectAll": "全选 {{totalCount}} 项"
+      }
+    }
+  }
+}

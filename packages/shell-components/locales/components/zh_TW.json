@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "選取值",
+      "required": "{{value}} (必要項目)",
+      "optional": "{{value}} (選用項目)",
+      "labelSuffix_required": " (必要項目)",
+      "labelSuffix_optional": " (選用項目)",
+      "hidePasswordLabel": "隱藏密碼",
+      "showPasswordLabel": "顯示密碼"
+    },
+    "validations": {
+      "required": "這是必要欄位",
+      "minLength": "此欄位至少應有 {{length}} 個字元",
+      "maxLength": "此欄位最多應有 {{length}} 個字元",
+      "min": "此欄位應有最小 {{value}} 值",
+      "max": "此欄位應有最大 {{value}} 值",
+      "patterns": "此欄位不符合所需模式",
+      "patterns_EMAIL": "此欄位應有有效的電子郵件",
+      "patterns_PHONE": "此欄位應有有效的電話號碼",
+      "patterns_ZIPCODE": "此欄位應有有效的郵遞區號",
+      "patterns_TIME": "此欄位應有有效的時間"
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "過濾",
+      "actions": {
+        "clearFilter": "清除篩選",
+        "resetFilters": "重設篩選條件",
+        "applyFilters": "套用篩選條件"
+      },
+      "tooltips": {
+        "clearFilter": "清除篩選"
+      },
+      "titles": {
+        "filter": "篩選選項"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "上一頁",
+      "forwardText": "下一頁",
+      "itemText": "{{ min }}– {{ max }} 個項目",
+      "itemRangeText": "{{ min }}– {{ max }} 個項目，共 {{ total }} 個項目",
+      "itemsPerPageText": "每頁的項目數：",
+      "pageNumberText": "頁碼",
+      "pageRangeText": "/ {{count}} 頁",
+      "pageRangeText_other": "/ {{count}} 頁",
+      "pageText": "頁 {{ page }}"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "選項"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "指派",
+      "save": "儲存",
+      "cancel": "取消",
+      "add": "新增",
+      "update": "更新",
+      "edit": "編輯",
+      "view": "檢視",
+      "viewDetails": "檢視其他詳細資料",
+      "close": "關閉",
+      "detail": "明細",
+      "delete": "刪除",
+      "apply": "套用",
+      "deactivate": "停用",
+      "activate": "啟動",
+      "confirm": "確認",
+      "proceed": "繼續進行",
+      "back": "上一步",
+      "ok": "確定",
+      "clearAll": "全部清除",
+      "done": "完成",
+      "select": "選取",
+      "manage": "管理",
+      "remove": "移除",
+      "saveAndAddMore": "儲存並新增更多",
+      "upload": "上傳",
+      "download": "下載",
+      "disable": "停用",
+      "enable": "啟用",
+      "uploadSave": "上傳並儲存",
+      "fileUpload": "在此拖放檔案或按一下以上傳",
+      "deleteFile": "刪除",
+      "showInfo": "顯示資訊",
+      "hideInfo": "隱藏資訊",
+      "refresh": "重新整理",
+      "resume": "回復",
+      "loadMore": "載入更多...",
+      "loading": "正在載入...",
+      "clearFilter": "清除篩選",
+      "generate": "產生"
+    },
+    "errors": {
+      "fileSizeLimit_title": "檔案大小超過限制",
+      "fileSizeLimit_description": "{{maxFileSize}} 檔案大小上限。選取新的檔案並重試。",
+      "invalidFileType_title": "無效的檔案類型",
+      "invalidFileType_description": "'{{fileName}}' 沒有有效的檔案類型。"
+    },
+    "messages": {
+      "fileUploadSizeDescription": "檔案大小上限是 {{maxFileSize}}。",
+      "fileUploadFormatDescription": "支援的檔案類型是 {{supportedFileFormats}}。",
+      "loading": "正在載入",
+      "leavePageConfirmationSubheading": "是否確定要離開此頁面？",
+      "leavePageConfirmationDescription": "您有未儲存的變更，若您繼續，將會遺失！",
+      "sessionTimeout": "您的工作階段將於 {{timeLeft}} 秒後終止。是否要延長工作階段？",
+      "sessionTimeout_icon": "通知"
+    },
+    "form": {
+      "field_required": "這是必要欄位",
+      "field_label": {
+        "required": "{{value}} (必要項目)",
+        "optional": "{{value}} (選用項目)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "找不到結果",
+      "message": "嘗試調整搜尋或篩選選項，以找到您在尋找的內容。",
+      "reset_filters": "清除搜尋和篩選",
+      "apiError": {
+        "title": "發生錯誤",
+        "description": "我們無法擷取結果。按一下重試以再試一次。",
+        "retry": "重試"
+      },
+      "notAuthorized": {
+        "title": "拒絕存取",
+        "description": "您沒有必要權限，無法檢視此頁面。若您認為此情況有誤，請聯絡管理員。"
+      },
+      "notFound": {
+        "title": "找不到頁面",
+        "description": "找不到您嘗試存取的頁面。"
+      },
+      "pageLoadError": {
+        "title": "發生錯誤",
+        "description": "載入此頁面的資料時發生錯誤。若問題持續存在，請重新整理或聯絡支援。",
+        "primaryAction": "重試",
+        "secondaryAction": "前往首頁"
+      },
+      "errorBoundary": {
+        "title": "發生錯誤",
+        "description": "執行動作時發生錯誤。按一下重試以便重新嘗試，或檢視詳細資訊以查看其他資訊。",
+        "primaryAction": "重試",
+        "secondaryAction": "前往首頁"
+      }
+    },
+    "filter-section": {
+      "filter": "過濾",
+      "clear-filter": "清除篩選"
+    },
+    "ariaLabel": {
+      "close": "關閉",
+      "sideNavigation": "次要導覽項目",
+      "notifications": "通知",
+      "userProfile": "使用者設定檔",
+      "userProfilePanel": "使用者設定檔動作",
+      "sesstionTimeout": "重新整理工作階段",
+      "autocompleteRightArrow": "搜尋選項"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "群組",
+      "total": "總計",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "表格式呈現",
+        "downloadAsCSV": "下載為 CSV"
+      },
+      "toolbar": {
+        "exportAsCSV": "匯出至 CSV",
+        "exportAsJPG": "匯出至 JPG",
+        "exportAsPNG": "匯出至 PNG",
+        "zoomIn": "放大",
+        "zoomOut": "縮小",
+        "resetZoom": "重設縮放",
+        "moreOptions": "其他選項",
+        "makeFullScreen": "進入全螢幕",
+        "exitFullScreen": "退出全螢幕",
+        "showAsTable": "顯示為表格"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "取消",
+        "items": {
+          "selected": "已選取 {{totalSelected}} 個項目"
+        },
+        "item": {
+          "selected": "已選取 {{totalSelected}} 個項目"
+        },
+        "selectAll": "選取全部 {{totalCount}} 個項目"
+      }
+    }
+  }
+}

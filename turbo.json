@@ -1,0 +1,27 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "pipeline": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**"]
+    },
+    "deploy": {
+      "dependsOn": ["build", "test", "lint"]
+    },
+    "test": {
+      "inputs": ["src1/**/*.{ts,tsx,js,jsx}", "test1/**/*.{ts,tsx,js,jsx}", "!src/**/*.stories.{ts,tsx,js,jsx}", "!storybook/**", "!stories/**"],
+      "outputs": ["build/reports/jest/**"]
+    },
+    "lint": {},
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "publish-pkg": {
+      "dependsOn": []
+    },
+    "pack-move": {
+      "dependsOn": []
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "@b2bi/sample-app",
+  "version": "1.1.0",
+  "description": "Sample B2Bi App",
+  "main": "es/index.js",
+  "module": "es/index.js",
+  "author": "Pradeep Kariyappa",
+  "license": "UNLICENSED",
+  "private": false,
+  "scripts": {
+    "prestart": "rm -rf node_modules/.cache",
+    "start": "react-scripts start --no-cache",
+    "prestart-craco": "rm -rf node_modules/.cache",
+    "start-craco": "craco start --workspace",
+    "start-oidc": "node ./oidc/server.js",
+    "build": "craco build --workspace",
+    "build-local": "CI=true react-scripts build",
+    "test": "react-scripts test --coverage --coverageDirectory='build/reports/jest' --watchAll=false",
+    "publish-pkg": "yarn publish",
+    "unpublish": "npm unpublish --force",
+    "pack-move": "yarn build && yarn pack && mv *.tgz ../../output/b2bi-sample-app.tgz",
+    "generateSchemas": "node ./scripts/generateSchemas.mjs",
+    "extractInterfaces": "node ./scripts/extractInterfaces.mjs"
+  },
+  "dependencies": {
+    "@b2bi/shell": "^1.1.1",
+    "@b2bi/styles": "^1.1.0",
+    "@b2bi/ui-lib": "^1.1.0",
+    "@carbon/charts-react": "^1.23.17"
+  },
+  "devDependencies": {
+    "@b2bi/build": "^1.1.0",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "cors": "^2.8.5",
+    "oidc-provider": "^8.8.1",
+    "typescript-json-schema": "^0.65.1"
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  },
+  "files": [
+    "es",
+    "lib"
+  ],
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

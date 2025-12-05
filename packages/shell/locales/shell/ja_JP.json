@@ -1,0 +1,227 @@
+{
+  "dashboard": "ダッシュボード",
+  "userProfile": "ユーザ プロファイル",
+  "login": {
+    "languageChooser": "言語の選択",
+    "welcome_message": "ようこそ ",
+    "logIn": "ログイン",
+    "loginHelpMessage": "お困りですか？管理者に連絡してください",
+    "passwordHelpMessage": "{{userId}} としてログイン中です。",
+    "notYou": "あなたではありませんか？",
+    "userId": "ユーザ ID",
+    "continue": "続行",
+    "login_btn": "ログイン",
+    "forgot_id_link": "ID をお忘れですか？",
+    "forgot_password_link": "パスワードをお忘れですか?",
+    "remember_id": "ID を記憶する",
+    "password": "パスワード",
+    "remember_password": "パスワードを記憶する",
+    "togglePasswordOn": "パスワードを表示する",
+    "togglePasswordOff": "パスワードを非表示にする",
+    "invalid_user_credentials": " 無効なユーザーID/パスワードです。再試行してください",
+    "server_not_reachable": "サーバーに接続できません"
+  },
+  "logout": {
+    "confirm_message": "このセッションからログアウトしますか?",
+    "logged_out_title": "ログアウトしました",
+    "logout_message": "{{appName}} から正常にログアウトしました",
+    "relogin_message": "ログインして別のセッションを始めることができます",
+    "relogin_action": "ログインに戻る"
+  },
+  "breadcrumb": {
+    "overflowmenu": "ブレッドクラム アイテムをさらに表示",
+    "pageNotFound": "ページが見つかりません",
+    "notAuthorized": "アクセスは拒否されました"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "割り当て",
+      "save": "保存",
+      "cancel": "キャンセル",
+      "add": "追加",
+      "update": "更新",
+      "edit": "編集",
+      "view": "表示",
+      "viewDetails": "詳細を表示",
+      "close": "閉じる",
+      "detail": "詳細",
+      "delete": "削除",
+      "apply": "適用",
+      "deactivate": "無効化",
+      "activate": "有効にする",
+      "confirm": "確認",
+      "proceed": "続行",
+      "clone": "複製",
+      "clear": "Clear",
+      "back": "戻る",
+      "ok": "OK",
+      "clearAll": "すべてクリア",
+      "done": "完了",
+      "select": "選択",
+      "manage": "管理",
+      "remove": "削除",
+      "saveAndAddMore": "保存してさらに追加",
+      "upload": "アップロード",
+      "download": "ダウンロード",
+      "disable": "使用不可",
+      "enable": "使用可能",
+      "uploadSave": "アップロードして保存",
+      "fileUpload": "ここにドラッグ アンド ドロップするか、クリックしてアップロード",
+      "deleteFile": "削除",
+      "showInfo": "情報を表示",
+      "hideInfo": "情報を非表示",
+      "refresh": "最新表示",
+      "resume": "再開",
+      "loadMore": "さらにロード...",
+      "loading": "ロードしています...",
+      "clearFilter": "フィルターを外す",
+      "generate": "生成",
+      "preview": "プレビュー",
+      "continue": "続行",
+      "confirmAndDelete": "確認して削除"
+    },
+    "errors": {
+      "fileSizeLimit_title": "ファイル サイズは上限を超えています",
+      "fileSizeLimit_description": "{{maxFileSize}} が最大ファイル サイズです。新しいファイルを選択して再試行してください。",
+      "invalidFileType_title": "無効なファイル タイプ",
+      "invalidFileType_description": "「{{fileName}}」は有効なファイル タイプではありません。"
+    },
+    "messages": {
+      "fileUploadSizeDescription": "最大ファイル サイズは {{maxFileSize}} です。Q",
+      "fileUploadFormatDescription": "サポートされているファイル タイプは {{supportedFileFormats}} です。",
+      "loading": "ロードしています",
+      "leavePageConfirmationSubheading": "このページから移動してもよろしいですか?",
+      "leavePageConfirmationDescription": "続行すると、未保存の変更が失われます。",
+      "sessionTimeout": "セッションは {{timeLeft}} 後に終了します。セッションを延長しますか?",
+      "sessionTimeout_icon": "通知"
+    },
+    "form": {
+      "field_required": "このフィールドは必須です",
+      "field_label": {
+        "required": "{{value}} (必須)",
+        "optional": "{{value}} (オプション)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "結果が見つかれません",
+      "message": "検索またはフィルター オプションを調整して、探しているものが見つかるかどうかお試しください。",
+      "reset_filters": "検索とフィルターをクリア",
+      "apiError": {
+        "title": "エラーが発生しました",
+        "description": "結果を取得できませんでした。再試行をクリックして、もう一度お試しください。",
+        "retry": "再試行"
+      },
+      "notAuthorized": {
+        "title": "アクセスは拒否されました",
+        "description": "このページを表示するために必要な権限がありません。これが間違いであると思われる場合は、管理者にお問い合わせください。"
+      },
+      "notFound": {
+        "title": "ページが見つかりません",
+        "description": "アクセスしようとしているページは見つかりません。"
+      },
+      "pageLoadError": {
+        "title": "エラーが発生しました",
+        "description": "このページのデータをロード中にエラーが発生しました。リフレッシュするか、問題が解決されない場合はサポートにお問い合わせください。",
+        "primaryAction": "再試行",
+        "secondaryAction": "ホーム ページに移動"
+      },
+      "errorBoundary": {
+        "title": "エラーが発生しました",
+        "description": "このアクションを実行中にエラーが発生しました。再試行をクリックしてもう一度試すか、詳細を表示して追加情報を確認してください。",
+        "primaryAction": "再試行",
+        "secondaryAction": "ホーム ページに移動"
+      }
+    },
+    "filter-section": {
+      "filter": "フィルター",
+      "clear-filter": "フィルターをクリア"
+    },
+    "ariaLabel": {
+      "close": "閉じる",
+      "sideNavigation": "2 次ナビゲーション アイテム",
+      "notifications": "通知",
+      "userProfile": "ユーザー プロファイル",
+      "userProfilePanel": "ユーザー プロファイル アクション",
+      "sesstionTimeout": "セッションをリフレッシュ"
+    }
+  },
+  "errorBoundary": {
+    "viewLogs": "ログを表示する",
+    "hideLogs": "ログを非表示にする",
+    "message": "メッセージ:",
+    "stack": "スタック トレース"
+  },
+  "pages": {
+    "addEdit": {
+      "pageDescription": "省略可能と明記されているものを除き、すべてのフィールドが必須です。"
+    }
+  },
+  "form": {
+    "labels": {
+      "selectValue": "値を選択",
+      "required": "{{value}} (必須)",
+      "optional": "{{value}} (オプション)",
+      "labelSuffix_required": " (必須)",
+      "labelSuffix_optional": " (オプション)"
+    },
+    "validations": {
+      "required": "このフィールドは必須です",
+      "minLength": "このフィールドには最低 {{length}} 文字が必要です",
+      "maxLength": "このフィールドには最大 {{length}} 文字が必要です",
+      "min": "このフィールドには最低 {{value}} の値が必要です",
+      "max": "このフィールドには最大 {{value}} の値が必要です",
+      "patterns": "このフィールドは必須パターンに合致しません",
+      "patterns_EMAIL": "このフィールドには有効なメール アドレスが必要です",
+      "patterns_PHONE": "このフィールドには有効な電話番号が必要です",
+      "patterns_ZIPCODE": "このフィールドには有効な郵便番号が必要です",
+      "patterns_TIME": "このフィールドには有効な時刻が必要です"
+    }
+  },
+  "modal": {
+    "labels": {
+      "confirm": "確認",
+      "warning": "警告",
+      "info": "情報",
+      "error": "エラー"
+    },
+    "actions": {
+      "confirm": "確認",
+      "cancel": "キャンセル",
+      "close": "閉じる",
+      "ok": "OK"
+    }
+  },
+  "notification": {
+    "close_arialabel": "通知を閉じる",
+    "statusIconDescription": "通知",
+    "timestamp": "タイムスタンプ [{{timestamp}}]",
+    "type": {
+      "success": "成功",
+      "error": "エラー",
+      "warning": "警告",
+      "info": "情報"
+    }
+  },
+  "wizard": {
+    "actions": {
+      "previous": "前",
+      "next": "次",
+      "submit": "送信",
+      "close": "閉じる",
+      "save": "保存",
+      "cancel": "キャンセル",
+      "saveAndClose": "保存して閉じる"
+    }
+  },
+  "sideNav": {
+    "menu": "シェル テスト",
+    "feature": "機能のテスト",
+    "form": "フォームのテスト"
+  },
+  "theme": {
+    "system": "システムのテーマ",
+    "light": "明るいテーマ",
+    "dark": "暗いテーマ"
+  }
+}

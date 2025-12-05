@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "Select a value",
+      "required": "{{value}} (required)",
+      "optional": "{{value}} (optional)",
+      "labelSuffix_required": " (required)",
+      "labelSuffix_optional": " (optional)",
+      "hidePasswordLabel": "Hide password",
+      "showPasswordLabel": "Show password"
+    },
+    "validations": {
+      "required": "This field is required",
+      "minLength": "This field should have minimum {{length}} characters",
+      "maxLength": "This field should have maximum {{length}} characters",
+      "min": "This field should have min {{value}} value",
+      "max": "This field should have max {{value}} value",
+      "patterns": "This field doesnot match the required pattern",
+      "patterns_EMAIL": "This field should have valid Email",
+      "patterns_PHONE": "This field should have valid Phone Number",
+      "patterns_ZIPCODE": "This field should have valid Postal code",
+      "patterns_TIME": "This field should have valid Time"
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "Filter",
+      "actions": {
+        "clearFilter": "Clear Filter",
+        "resetFilters": "Reset Filters",
+        "applyFilters": "Apply Filters"
+      },
+      "tooltips": {
+        "clearFilter": "Clear Filter"
+      },
+      "titles": {
+        "filter": "Filter Options"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "Previous page",
+      "forwardText": "Next page",
+      "itemText": "{{ min }}– {{ max }} items",
+      "itemRangeText": "{{ min }}– {{ max }} of {{ total }} items",
+      "itemsPerPageText": "Items per page:",
+      "pageNumberText": "Page Number",
+      "pageRangeText": "of {{count}} page",
+      "pageRangeText_other": "of {{count}} pages",
+      "pageText": "page {{ page }}"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "Options"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Assign",
+      "save": "Save",
+      "cancel": "Cancel",
+      "add": "Add",
+      "update": "Update",
+      "edit": "Edit",
+      "view": "View",
+      "viewDetails": "View More Details",
+      "close": "Close",
+      "detail": "Detail",
+      "delete": "Delete",
+      "apply": "Apply",
+      "deactivate": "Deactivate",
+      "activate": "Activate",
+      "confirm": "Confirm",
+      "proceed": "Proceed",
+      "back": "Back",
+      "ok": "OK",
+      "clearAll": "Clear All",
+      "done": "Done",
+      "select": "Select",
+      "manage": "Manage",
+      "remove": "Remove",
+      "saveAndAddMore": "Save and Add More",
+      "upload": "Upload",
+      "download": "Download",
+      "disable": "Disable",
+      "enable": "Enable",
+      "uploadSave": "Upload and Save",
+      "fileUpload": "Drag and drop files here or click to upload",
+      "deleteFile": "Delete",
+      "showInfo": "Show Info",
+      "hideInfo": "Hide Info",
+      "refresh": "Refresh",
+      "resume": "Resume",
+      "loadMore": "Load more...",
+      "loading": "Loading...",
+      "clearFilter": "Clear Filter",
+      "generate": "Generate"
+    },
+    "errors": {
+      "fileSizeLimit_title": "File size exceeds limit",
+      "fileSizeLimit_description": "{{maxFileSize}} max file size. Select a new file and try again.",
+      "invalidFileType_title": "Invalid file type",
+      "invalidFileType_description": "'{{fileName}}' does not have a valid file type."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Max file size is {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Supported file types are {{supportedFileFormats}}.",
+      "loading": "Loading",
+      "leavePageConfirmationSubheading": "Are you sure you want to leave this page?",
+      "leavePageConfirmationDescription": "You have unsaved changes that will be lost if you proceed!",
+      "sessionTimeout": "Your session will terminate in {{timeLeft}} seconds. Do you wish to extend your session?",
+      "sessionTimeout_icon": "Notification"
+    },
+    "form": {
+      "field_required": "This field is required",
+      "field_label": {
+        "required": "{{value}} (required)",
+        "optional": "{{value}} (optional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "No results found",
+      "message": "Try adjusting your search or filter options to find what you're looking for.",
+      "reset_filters": "Clear Search and Filters",
+      "apiError": {
+        "title": "Something’s wrong",
+        "description": "We were unable to fetch results. Click Retry to try again.",
+        "retry": "Retry"
+      },
+      "notAuthorized": {
+        "title": "Access Denied",
+        "description": "You do not have the necessary permissions to view this page. Please contact your administrator if you believe this is a mistake."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "The page you are trying to access cannot be found."
+      },
+      "pageLoadError": {
+        "title": "Something went wrong",
+        "description": "An error occurred while loading the data for this page. Please refresh or contact support if the problem persists.",
+        "primaryAction": "Retry",
+        "secondaryAction": "Go to home page"
+      },
+      "errorBoundary": {
+        "title": "Something went wrong",
+        "description": "An error occurred when performing the action. Click Retry to try again or view details to see additional information.",
+        "primaryAction": "Retry",
+        "secondaryAction": "Go to home page"
+      }
+    },
+    "filter-section": {
+      "filter": "Filter",
+      "clear-filter": "Clear Filters"
+    },
+    "ariaLabel": {
+      "close": "Close",
+      "sideNavigation": "Secondary Navigation items",
+      "notifications": "Notifications",
+      "userProfile": "User profile",
+      "userProfilePanel": "User Profile actions",
+      "sesstionTimeout": "Refresh session",
+      "autocompleteRightArrow": "Search options"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "Group",
+      "total": "Total",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "Tabular representation",
+        "downloadAsCSV": "Download as CSV"
+      },
+      "toolbar": {
+        "exportAsCSV": "Export to CSV",
+        "exportAsJPG": "Export to JPG",
+        "exportAsPNG": "Export to PNG",
+        "zoomIn": "Zoom in",
+        "zoomOut": "Zoom out",
+        "resetZoom": "Reset zoom",
+        "moreOptions": "More options",
+        "makeFullScreen": "Make fullscreen",
+        "exitFullScreen": "Exit fullscreen",
+        "showAsTable": "Show as table"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "Cancel",
+        "items": {
+          "selected": "{{totalSelected}} items selected"
+        },
+        "item": {
+          "selected": "{{totalSelected}} item selected"
+        },
+        "selectAll": "Select all {{totalCount}} items"
+      }
+    }
+  }
+}

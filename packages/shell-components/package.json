@@ -1,0 +1,61 @@
+{
+  "name": "@b2bi/components",
+  "version": "1.1.1",
+  "description": "React Shell components for B2Bi Apps",
+  "main": "es/index.js",
+  "module": "es/index.js",
+  "style": "es/styles.css",
+  "author": "Pradeep Kariyappa",
+  "license": "UNLICENSED",
+  "private": false,
+  "scripts": {
+    "prebuild": "rm -rf es && rm -rf lib",
+    "build": "node tasks/build.js",
+    "build-dev": "webpack --mode development",
+    "publish-pkg": "yarn publish",
+    "unpublish": "npm unpublish --force",
+    "pack-move": "yarn build && yarn pack && mv *.tgz ../../output/b2bi-components.tgz",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "build-storybook",
+    "test": "react-scripts test --coverage --coverageDirectory='build/reports/jest' --watchAll=false"
+  },
+  "dependencies": {
+    "@b2bi/utils": "^1.1.0"
+  },
+  "peerDependencies": {
+    "@b2bi/ui-lib": "^1.1.0"
+  },
+  "devDependencies": {
+    "@b2bi/build": "^1.1.0"
+  },
+  "rollup": {
+    "watch": {
+      "include": "src/**",
+      "buildDelay": 1000
+    }
+  },
+  "publishConfig": {
+    "registry": "https://artifactory.syncdi1.us.syncsort.com/artifactory/api/npm/b2bi-npm/"
+  },
+  "files": [
+    "es",
+    "lib",
+    "locales"
+  ],
+  "jest": {
+    "moduleNameMapper": {
+      "axios": "axios/dist/node/axios.cjs"
+    },
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "/storybook/",
+      "/stories/",
+      "\\.stories\\.(js|jsx|ts|tsx)$"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx,ts,tsx}",
+      "!src/**/*.stories.{js,jsx,ts,tsx}",
+      "!**/node_modules/**"
+    ]
+  }
+}

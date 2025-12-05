@@ -1,0 +1,31 @@
+{
+  "name": "@b2bi/login",
+  "version": "1.1.0",
+  "description": "React login App",
+  "main": "src/index.js",
+  "author": "Kaishav Saini",
+  "license": "UNLICENSED",
+  "private": true,
+  "peerDependencies": {
+    "@b2bi/ui-lib": "^1.1.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "pack-and-move": "yarn build && yarn pack && mv *.tgz ../../output/b2bi-login.tgz"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}

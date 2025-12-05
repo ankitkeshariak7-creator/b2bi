@@ -1,0 +1,36 @@
+@use '@carbon/grid';
+@use '@carbon/layout';
+@use '@carbon/react/scss/spacing' as *;
+@use '@carbon/colors';
+@use '@carbon/type';
+
+.sfg--selected-values {
+  display: flex;
+  flex-direction: column;
+
+  .sfg--selected-values-header {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .sfg--selected-values-pill-container {
+    display: flex;
+    flex-wrap: wrap;
+    padding-inline-start: $spacing-05;
+    padding-inline-end: $spacing-05;
+    overflow: auto;
+  }
+
+  .sfg--selected-values-label-pill {
+    margin-block: 0 $spacing-03;
+    margin-inline: $spacing-03 $spacing-03;
+  }
+
+  .sfg--selected-values-label,
+  .sfg--selected-values-clearall {
+    padding: 16px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+  }
+}

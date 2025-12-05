@@ -1,0 +1,37 @@
+.cds-datetime-input {
+  .cds-datetime-date {
+    min-height: 2rem !important;
+    .cds--date-picker {
+      inline-size: 100% !important;
+      .cds--date-picker-container {
+        inline-size: 100% !important;
+        .cds--date-picker-input__wrapper {
+          span {
+            inline-size: 100% !important;
+            input {
+              inline-size: 100% !important;
+            }
+          }
+        }
+      }
+    }
+  }
+  .cds-datetime-time {
+    inline-size: unset !important;
+    .cds--time-picker {
+      inline-size: 100% !important;
+      .cds--time-picker__input {
+        inline-size: 50% !important;
+        .cds--time-picker__input-field {
+          inline-size: 100% !important;
+        }
+      }
+      .cds--time-picker__select {
+        inline-size: 50% !important;
+        .cds--select-input {
+          inline-size: 100% !important;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+.cds--file__selected-file {
+  max-inline-size: unset;
+}
+
+.cds--file__drop-container {
+  max-inline-size: unset;
+}
+
+.cds--file-container {
+  margin-top: $spacing-03;
+  .cds--file-container--drop {
+    .cds--label-description {
+      margin-block-end: $spacing-03;
+    }
+  }
+}
+
+
+.cds--file-upload-container {
+    .cds--file__drop-container {
+      max-inline-size: unset;
+    }
+    .cds--file__drop-container-error {
+      border: 2px solid var(--cds-support-error, #da1e28);
+    }
+    .cds--form-requirement {
+      display: contents;
+      color: var(--cds-text-error, #da1e28);
+    }
+  }
+  

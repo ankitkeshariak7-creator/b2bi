@@ -1,0 +1,116 @@
+@use '@carbon/react/scss/spacing' as *;
+
+.sfg--datatable-treeview-container {
+  // background: var(--cds-layer);
+  height: 100%;
+  margin: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  .sfg--datatable-treeview-container-grid {
+    flex-grow: 1;
+    padding-inline-start: 0px;
+    padding-inline-end: 0px;
+    font-size: 14px;
+    .sfg--treeview-container-grid-col {
+      background-color: var(--cds-layer);
+      margin: 0px;
+      .sfg--applied-filter-section-pills {
+        margin: $spacing-03;
+      }
+    }
+    .sfg--treeview-filter-section {
+      border-inline-end: 1px solid var(--cds-border-subtle);
+    }
+
+    .sfg--tree-view-border {
+      border-inline-start: 1px solid #c6c6c6;
+      // margin-inline-start: -10px;
+    }
+
+    .sfg--datatable-treeview--header {
+      height: $spacing-09;
+      margin-bottom: 0px;
+      align-items: center;
+      align-self: center;
+      background-color: var(--cds-layer-accent-01);
+      width: 100%;
+      font-weight: var(--cds-heading-compact-01-font-weight);
+      line-height: var(--cds-heading-compact-01-line-height);
+      font-size: var(--cds-heading-compact-01-font-size);
+      padding-inline-start: $spacing-05;
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+      margin-inline-start: 0rem;
+      margin-inline-end: 0rem;
+    }
+
+    .sfg--datatable-treeview--content {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      .sfg--datatable-treeview--body-container {
+        flex-grow: 1;
+      }
+    }
+    .cds--subgrid {
+      margin-inline: 0px;
+    }
+
+    .sfg--datatable-treeview--header-container {
+      display: flex;
+      .sfg--datatable-treeview--header {
+        flex-grow: 1;
+        flex-basis: 0;
+        width: 50%;
+        display: flex;
+        font-size: 14px;
+        font-weight: 600;
+        padding-inline-start: $spacing-05;
+        height: $spacing-09;
+        align-items: center;
+      }
+    }
+
+    .sfg--datatable-treeview--body-container {
+      display: flex;
+      // height: 0;
+      .sfg--datatable-treeview--section {
+        flex-grow: 1;
+        flex-basis: 0;
+        height: 100%;
+        width: 50%;
+        overflow: auto;
+      }
+    }
+
+    .sfg--tree-view {
+      height: 100%;
+    }
+    .sfg--datatable-treeview--section {
+      //height: 300px;
+      //overflow: auto;
+    }
+
+    .sfg--emptystate {
+      padding-inline-start: 72px;
+      padding-inline-end: 72px;
+      height: 100%;
+    }
+    .sfg--emptystate-image {
+      text-align: center;
+      > svg {
+        width: 76px;
+        height: 76px;
+        color: #a8a8a8;
+      }
+    }
+
+    .sfg--emptystate-description {
+      font-weight: 400;
+      font-size: 14px;
+      color: #a8a8a8;
+      text-align: center;
+      padding-top: 16px;
+    }
+  }
+}

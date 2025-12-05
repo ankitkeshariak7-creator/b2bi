@@ -1,0 +1,228 @@
+{
+  "dashboard": "Dashboard",
+  "userProfile": "User Profile",
+
+  "login": {
+    "languageChooser": "Choose the language",
+    "welcome_message": "Welcome to",
+    "logIn": "Log in",
+    "loginHelpMessage": "Need help? Contact Administrator",
+    "passwordHelpMessage": "Logging in as {{userId}}.",
+    "notYou": "Not you?",
+    "userId": "User Id",
+    "continue": "Continue",
+    "login_btn": "Log in",
+    "forgot_id_link": "Forgot ID?",
+    "forgot_password_link": "Forgot Password?",
+    "remember_id": "Remember ID",
+    "password": "Password",
+    "remember_password": "Remember Password",
+    "togglePasswordOn": "Show password",
+    "togglePasswordOff": "Hide password",
+    "invalid_user_credentials": " Invalid Userid/Password. Please try again",
+    "server_not_reachable": "Server not reachable"
+  },
+  "logout": {
+    "confirm_message": "Are you sure you want to logout from this session?",
+    "logged_out_title": "Logged out",
+    "logout_message": "You have successfully logged out of {{appName}}",
+    "relogin_message": "You can start another session by logging in",
+    "relogin_action": "Back to login"
+  },
+  "breadcrumb": {
+    "overflowmenu": "More breadcrumb items",
+    "pageNotFound": "Page Not Found",
+    "notAuthorized": "Access Denied"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Assign",
+      "save": "Save",
+      "cancel": "Cancel",
+      "add": "Add",
+      "update": "Update",
+      "edit": "Edit",
+      "view": "View",
+      "viewDetails": "View More Details",
+      "close": "Close",
+      "detail": "Detail",
+      "delete": "Delete",
+      "apply": "Apply",
+      "deactivate": "Deactivate",
+      "activate": "Activate",
+      "confirm": "Confirm",
+      "proceed": "Proceed",
+      "clone": "Clone",
+      "clear": "Clear",
+      "back": "Back",
+      "ok": "OK",
+      "clearAll": "Clear All",
+      "done": "Done",
+      "select": "Select",
+      "manage": "Manage",
+      "remove": "Remove",
+      "saveAndAddMore": "Save and Add More",
+      "upload": "Upload",
+      "download": "Download",
+      "disable": "Disable",
+      "enable": "Enable",
+      "uploadSave": "Upload and Save",
+      "fileUpload": "Drag and drop files here or click to upload",
+      "deleteFile": "Delete",
+      "showInfo": "Show Info",
+      "hideInfo": "Hide Info",
+      "refresh": "Refresh",
+      "resume": "Resume",
+      "loadMore": "Load more...",
+      "loading": "Loading...",
+      "clearFilter": "Clear Filter",
+      "generate": "Generate",
+      "preview": "Preview",
+      "continue": "Continue",
+      "confirmAndDelete": "Confirm & Delete"
+    },
+    "errors": {
+      "fileSizeLimit_title": "File size exceeds limit",
+      "fileSizeLimit_description": "{{maxFileSize}} max file size. Select a new file and try again.",
+      "invalidFileType_title": "Invalid file type",
+      "invalidFileType_description": "'{{fileName}}' does not have a valid file type."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "Max file size is {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Supported file types are {{supportedFileFormats}}.",
+      "loading": "Loading",
+      "leavePageConfirmationSubheading": "Are you sure you want to leave this page?",
+      "leavePageConfirmationDescription": "You have unsaved changes that will be lost if you proceed!",
+      "sessionTimeout": "Your session will terminate in {{timeLeft}} seconds. Do you wish to extend your session?",
+      "sessionTimeout_icon": "Notification"
+    },
+    "form": {
+      "field_required": "This field is required",
+      "field_label": {
+        "required": "{{value}} (required)",
+        "optional": "{{value}} (optional)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "No results found",
+      "message": "Try adjusting your search or filter options to find what you're looking for.",
+      "reset_filters": "Clear Search and Filters",
+      "apiError": {
+        "title": "Something’s wrong",
+        "description": "We were unable to fetch results. Click Retry to try again.",
+        "retry": "Retry"
+      },
+      "notAuthorized": {
+        "title": "Access Denied",
+        "description": "You do not have the necessary permissions to view this page. Please contact your administrator if you believe this is a mistake."
+      },
+      "notFound": {
+        "title": "Page not found",
+        "description": "The page you are trying to access cannot be found."
+      },
+      "pageLoadError": {
+        "title": "Something went wrong",
+        "description": "An error occurred while loading the data for this page. Please refresh or contact support if the problem persists.",
+        "primaryAction": "Retry",
+        "secondaryAction": "Go to home page"
+      },
+      "errorBoundary": {
+        "title": "Something went wrong",
+        "description": "An error occurred when performing the action. Click Retry to try again or view details to see additional information.",
+        "primaryAction": "Retry",
+        "secondaryAction": "Go to home page"
+      }
+    },
+    "filter-section": {
+      "filter": "Filter",
+      "clear-filter": "Clear Filters"
+    },
+    "ariaLabel": {
+      "close": "Close",
+      "sideNavigation": "Secondary Navigation items",
+      "notifications": "Notifications",
+      "userProfile": "User profile",
+      "userProfilePanel": "User Profile actions",
+      "sesstionTimeout": "Refresh session"
+    }
+  },
+  "errorBoundary": {
+    "viewLogs": "View Logs",
+    "hideLogs": "Hide Logs",
+    "message": "Message:",
+    "stack": "Stacktrace:"
+  },
+  "pages": {
+    "addEdit": {
+      "pageDescription": "All fields are required unless marked optional."
+    }
+  },
+  "form": {
+    "labels": {
+      "selectValue": "Select a value",
+      "required": "{{value}} (required)",
+      "optional": "{{value}} (optional)",
+      "labelSuffix_required": " (required)",
+      "labelSuffix_optional": " (optional)"
+    },
+    "validations": {
+      "required": "This field is required",
+      "minLength": "This field should have minimum {{length}} characters",
+      "maxLength": "This field should have maximum {{length}} characters",
+      "min": "This field should have min {{value}} value",
+      "max": "This field should have max {{value}} value",
+      "patterns": "This field doesnot match the required pattern",
+      "patterns_EMAIL": "This field should have valid Email",
+      "patterns_PHONE": "This field should have valid Phone Number",
+      "patterns_ZIPCODE": "This field should have valid Postal code",
+      "patterns_TIME": "This field should have valid Time"
+    }
+  },
+  "modal": {
+    "labels": {
+      "confirm": "Confirm",
+      "warning": "Warning",
+      "info": "Information",
+      "error": "Error"
+    },
+    "actions": {
+      "confirm": "Confirm",
+      "cancel": "Cancel",
+      "close": "Close",
+      "ok": "OK"
+    }
+  },
+  "notification": {
+    "close_arialabel": "Closes notification",
+    "statusIconDescription": "Notification",
+    "timestamp": "Timestamp [{{timestamp}}]",
+    "type": {
+      "success": "Success",
+      "error": "Error",
+      "warning": "Warning",
+      "info": "Information"
+    }
+  },
+  "wizard": {
+    "actions": {
+      "previous": "Previous",
+      "next": "Next",
+      "submit": "Submit",
+      "close": "Close",
+      "save": "Save",
+      "cancel": "Cancel",
+      "saveAndClose": "Save and Close"
+    }
+  },
+  "sideNav": {
+    "menu": "Shell Test",
+    "feature": "Feature Test",
+    "form": "Form Test"
+  },
+  "theme": {
+    "system": "System Theme",
+    "light": "Light Theme",
+    "dark": "Dark Theme"
+  }
+}

@@ -1,0 +1,67 @@
+@use '@carbon/react/scss/theme' as *;
+
+.shell-wizard {
+  display: flex;
+  height: 100%;
+  border-top: 1px solid $border-subtle-03;
+
+  .shell-wizard-progressbar {
+    width: 20%;
+    border-inline-end: 1px solid $border-subtle-03;
+    padding: 1rem;
+    .cds--progress--vertical .cds--progress-label {
+      max-width: 20rem;
+    }
+
+    // .sfg--progress-step--complete.cds--progress-step--complete {
+    //   svg {
+    //       fill: var(--cds-support-success);
+    //   }
+    //   .cds--progress-line {
+    //       background-color: var(--cds-support-success, #0f62fe);
+    //   }
+    // }
+
+    .sfg--progress-step--current {
+      .cds--progress-label,
+      .cds--progress-optional {
+        font-weight: bold;
+      }
+    }
+  }
+
+  .shell-wizard-step {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .shell-wizard-step-content {
+    flex-grow: 1;
+    overflow: auto;
+    // min-height: 100%;
+
+    .page-header-container .b2bi--page-header {
+      padding-block-end: 1.5rem;
+      padding-block-start: 1rem;
+      padding-inline: 1rem;
+      .b2bi--page-header__title {
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 28px;
+        text-align: start;
+      }
+      .b2bi--page-header__description {
+        font-family: 'IBM Plex Sans';
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 28px;
+        text-align: start;
+        color: var(--cds-text-primary, #161616);
+      }
+    }
+  }
+  .shell-wizard-actions {
+    border-top: 1px solid $border-subtle-03;
+    padding: 1rem;
+  }
+}

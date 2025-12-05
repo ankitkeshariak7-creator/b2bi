@@ -1,0 +1,45 @@
+@use '@carbon/react/scss/spacing' as *;
+
+.cds--modal-container-body {
+  .page-content {
+    display: contents;
+  }
+}
+
+.sfg--modal-description {
+  margin-block: 0 $spacing-05;   
+  margin-inline: $spacing-05 0;
+}
+
+.cds--modal-lg {
+  .cds--modal-container {
+    height: 100%;
+    // width: 100%;
+  }
+}
+
+.cds--modal-md {
+  .cds--modal-container {
+    height: 80%;
+    // width: 100%;
+  }
+}
+
+.cds--modal-sm {
+  .cds--modal-container {
+    height: 60%;
+    // width: 100%;
+  }
+}
+
+.cds--btn-set:not(.cds--modal-footer) .cds--btn {
+  max-inline-size: 15rem;
+}
+
+.cds--modal-footer .cds--btn {
+  flex: 0 1 auto;
+}
+
+.cds--modal-container--full-width .cds--modal-content {
+  margin-bottom: $spacing-05;
+}

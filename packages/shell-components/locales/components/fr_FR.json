@@ -1,0 +1,208 @@
+{
+  "form": {
+    "labels": {
+      "selectValue": "Sélectionner une valeur",
+      "required": "{{value}} (obligatoire)",
+      "optional": "{{value}} (en option)",
+      "labelSuffix_required": " (obligatoire)",
+      "labelSuffix_optional": " (en option)",
+      "hidePasswordLabel": "Masquer le mot de passe",
+      "showPasswordLabel": "Afficher le mot de passe"
+    },
+    "validations": {
+      "required": "Cette zone est obligatoire",
+      "minLength": "Cette zone doit contenir {{length}} caractères minimum.",
+      "maxLength": "Cette zone doit contenir {{length}} caractères maximum.",
+      "min": "Cette zone doit contenir la valeur {{value}} minimale.",
+      "max": "Cette zone doit contenir la valeur {{value}} maximale.",
+      "patterns": "Cette zone ne correspond pas au modèle demandé.",
+      "patterns_EMAIL": "Cette zone doit contenir une adresse e-mail valide.",
+      "patterns_PHONE": "Cette zone doit contenir un numéro de téléphone valide.",
+      "patterns_ZIPCODE": "Cette zone doit contenir un code postal valide.",
+      "patterns_TIME": "Cette zone doit contenir une heure valide."
+    }
+  },
+  "dataTable": {
+    "filter": {
+      "iconDescription": "Filtre",
+      "actions": {
+        "clearFilter": "Annuler le filtrage",
+        "resetFilters": "Réinitialiser les filtres",
+        "applyFilters": "Appliquer les filtres"
+      },
+      "tooltips": {
+        "clearFilter": "Annuler le filtrage"
+      },
+      "titles": {
+        "filter": "Options de filtrage"
+      }
+    },
+    "search": {
+      "actions": {
+        "search": ""
+      }
+    },
+    "pagination": {
+      "backwardText": "Page précédente",
+      "forwardText": "Page suivante",
+      "itemText": "{{ min }}– {{ max }} éléments",
+      "itemRangeText": "{{ min }}– {{ max }} sur {{ total }} éléments",
+      "itemsPerPageText": "Nombre d'éléments par page :",
+      "pageNumberText": "Numéro de page",
+      "pageRangeText": "sur {{count}} page",
+      "pageRangeText_other": "sur {{count}} pages",
+      "pageText": "page {{ page }}"
+    }
+  },
+  "overflowMenu": {
+    "iconDescription": "Options"
+  },
+  "common": {
+    "value": "{{value}}",
+    "actions": {
+      "assign": "Affecter",
+      "save": "Enregistrer",
+      "cancel": "Annuler",
+      "add": "Ajouter",
+      "update": "Mettre à jour",
+      "edit": "Modifier",
+      "view": "Afficher",
+      "viewDetails": "Afficher plus de détails",
+      "close": "Fermer",
+      "detail": "Détail",
+      "delete": "Supprimer",
+      "apply": "Appliquer",
+      "deactivate": "Désactiver",
+      "activate": "Activer",
+      "confirm": "Confirmer",
+      "proceed": "Continuer",
+      "back": "Précédent",
+      "ok": "OK",
+      "clearAll": "Désélectionner tout",
+      "done": "Effectué",
+      "select": "Sélectionner",
+      "manage": "Gérer",
+      "remove": "Retirer",
+      "saveAndAddMore": "Enregistrer et ajouter plus",
+      "upload": "Charger",
+      "download": "Télécharger",
+      "disable": "Désactiver",
+      "enable": "Activer",
+      "uploadSave": "Charger et enregistrer",
+      "fileUpload": "Glissez et déposez les fichiers ici ou cliquez sur Charger",
+      "deleteFile": "Supprimer",
+      "showInfo": "Afficher les informations",
+      "hideInfo": "Masquer les informations",
+      "refresh": "Actualiser",
+      "resume": "Reprendre",
+      "loadMore": "Charger plus...",
+      "loading": "Chargement en cours...",
+      "clearFilter": "Annuler le filtrage",
+      "generate": "Générer"
+    },
+    "errors": {
+      "fileSizeLimit_title": "La taille du fichier dépasse la limite",
+      "fileSizeLimit_description": "Taille de fichier {{maxFileSize}} max. Sélectionnez un autre fichier et réessayez.",
+      "invalidFileType_title": "Type de fichier non valide",
+      "invalidFileType_description": "« {{fileName}} » n'a pas de type de fichier valide."
+    },
+    "messages": {
+      "fileUploadSizeDescription": "La taille de fichier maximale est {{maxFileSize}}.",
+      "fileUploadFormatDescription": "Les types de fichier pris en charge sont {{supportedFileFormats}}.",
+      "loading": "Chargement en cours",
+      "leavePageConfirmationSubheading": "Voulez-vous vraiment quitter cette page ?",
+      "leavePageConfirmationDescription": "Vous avez des modifications non enregistrées que vous perdrez si vous continuez !",
+      "sessionTimeout": "Votre session prendra fin dans {{timeLeft}} secondes. Souhaitez-vous la prolonger ?",
+      "sessionTimeout_icon": "Notification"
+    },
+    "form": {
+      "field_required": "Cette zone est obligatoire",
+      "field_label": {
+        "required": "{{value}} (obligatoire)",
+        "optional": "{{value}} (en option)"
+      }
+    },
+    "emptyState": {
+      "no_result_found": "Aucun résultat trouvé",
+      "message": "Essayez d'adapter vos options de recherche ou de filtrage pour obtenir les informations que vous recherchez.",
+      "reset_filters": "Effacer la recherche et les filtres",
+      "apiError": {
+        "title": "Une erreur est survenue",
+        "description": "Nous n'avons pas pu extraire les résultats. Cliquez sur Réessayer.",
+        "retry": "Essayer de nouveau"
+      },
+      "notAuthorized": {
+        "title": "Accès refusé",
+        "description": "Vous ne disposez pas des permissions nécessaires pour afficher cette page. Contactez votre administrateur si vous pensez qu'il s'agit d'une erreur."
+      },
+      "notFound": {
+        "title": "Page introuvable",
+        "description": "Impossible de trouver la page à laquelle vous essayez d'accéder."
+      },
+      "pageLoadError": {
+        "title": "Une erreur est survenue.",
+        "description": "Une erreur est survenue pendant le chargement des données de cette page. Actualisez-la ou contactez l'assistance si le problème persiste.",
+        "primaryAction": "Essayer de nouveau",
+        "secondaryAction": "Aller à la page d'accueil"
+      },
+      "errorBoundary": {
+        "title": "Une erreur est survenue.",
+        "description": "Une erreur est survenue lors de la réalisation de cette action. Cliquez sur Réessayer ou affichez les détails pour en savoir  plus.",
+        "primaryAction": "Essayer de nouveau",
+        "secondaryAction": "Aller à la page d'accueil"
+      }
+    },
+    "filter-section": {
+      "filter": "Filtre",
+      "clear-filter": "Annuler le filtrage"
+    },
+    "ariaLabel": {
+      "close": "Fermer",
+      "sideNavigation": "Éléments de navigation secondaire",
+      "notifications": "Notifications",
+      "userProfile": "Profil utilisateur",
+      "userProfilePanel": "Actions du profil utilisateur",
+      "sesstionTimeout": "Actualiser la session",
+      "autocompleteRightArrow": "Options de recherche"
+    }
+  },
+  "chart": {
+    "translations": {
+      "group": "Groupe",
+      "total": "Total",
+      "meter": {
+        "title": ""
+      },
+      "tabularRep": {
+        "title": "Représentation tabulaire",
+        "downloadAsCSV": "Télécharger au format CSV"
+      },
+      "toolbar": {
+        "exportAsCSV": "Exporter au format CSV",
+        "exportAsJPG": "Exporter au format JPG",
+        "exportAsPNG": "Exporter au format PNG",
+        "zoomIn": "Zoom avant",
+        "zoomOut": "Zoom arrière",
+        "resetZoom": "Réinitialiser le zoom",
+        "moreOptions": "Plus d'options",
+        "makeFullScreen": "Passer en plein écran",
+        "exitFullScreen": "Quitter le plein écran",
+        "showAsTable": "Afficher sous la forme d'une table"
+      }
+    }
+  },
+  "carbon": {
+    "table": {
+      "batch": {
+        "cancel": "Annuler",
+        "items": {
+          "selected": "{{totalSelected}} éléments sélectionnés"
+        },
+        "item": {
+          "selected": "{{totalSelected}} élément sélectionné"
+        },
+        "selectAll": "Sélectionner tous les {{totalCount}} éléments"
+      }
+    }
+  }
+}

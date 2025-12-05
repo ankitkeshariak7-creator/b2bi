@@ -1,0 +1,55 @@
+@use '@carbon/react/scss/spacing' as *;
+
+.cds--form {
+  .sfg--grid--form {
+    padding: 0px !important;
+    margin: 0px !important;
+
+    .cds--form-item:not(.cds--checkbox-wrapper, .cds--toggle-wrapper),
+    .cds--list-box__wrapper {
+      margin-top: $spacing-03;
+      margin-bottom: $spacing-03;
+      min-height: 5.5rem;
+    }
+
+    .cds--form-item.cds--toggle-wrapper {
+      margin-top: $spacing-03;
+      margin-bottom: $spacing-03;
+    }
+  }
+}
+
+.cds--form {
+  .cds--form-item,
+  .cds--list-box__wrapper {
+    .cds--tooltip {
+      .cds--btn {
+        padding: 0px 0px 0px 0px;
+        margin-inline-start: $spacing-03;
+        min-block-size: $spacing-05 !important;
+        border: 0px;
+      }
+    }
+  }
+
+  .cds--btn--tertiary.cds--btn--row {
+    margin-top: $spacing-07;
+  }
+}
+
+.cds--form.sfg--form-readonly {
+  .sfg--grid--form {
+    .cds--form-item {
+      min-height: $spacing-09 + $spacing-03;
+    }
+  }
+}
+
+.sfg--form-fields-as-data-label {
+  .cds--text-input {
+    padding: 0px;
+    border: none;
+    background-color: var(--cds-field);
+    color: $text-primary;
+  }
+}

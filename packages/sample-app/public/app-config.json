@@ -1,0 +1,17 @@
+{
+  "application": {
+    "env": "prod"
+  },
+  "backend": {
+    "baseUrl": "https://10.15.106.190:9999"
+  },
+  "oidcConfig": {
+    "authority": "http://localhost:3020/oidc",
+    "clientId": "mock-client",
+    "redirectUri": "http://localhost:3010/sample-app",
+    "postLogoutRedirectUri": "http://localhost:3010/sample-app",
+    "responseType": "code",
+    "scope": "openid",
+    "disablePkce": false
+  }
+}

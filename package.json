@@ -1,0 +1,49 @@
+{
+  "name": "b2bi-ui-shared",
+  "version": "1.0.0",
+  "description": "B2Bi Shared components",
+  "main": "index.js",
+  "type": "module",
+  "repository": "ssh://git@sourcefront.syncsort.com/pem/b2bi-ui-shared.git",
+  "author": "Pradeep K <Pradeep.K@precisely.com>",
+  "license": "UNLICENSED",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "packageManager": "yarn@1.22.19",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "setup": "yarn install",
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "test": "turbo run test --filter=@b2bi/utils --filter=@b2bi/shell --filter=@b2bi/components -- --passWithNoTests",
+    "generate-coverage-report": "node scripts/merge-coverage.js",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "publish": "node ./scripts/publish-packages.js",
+    "pack-move": "turbo run pack-move --force"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.27.7",
+    "@babel/preset-env": "^7.27.2",
+    "@babel/preset-react": "^7.27.1",
+    "babel-jest": "^30.0.2",
+    "identity-obj-proxy": "^3.0.0",
+    "istanbul-lib-coverage": "^3.2.2",
+    "istanbul-lib-report": "^3.0.1",
+    "istanbul-reports": "^3.1.7",
+    "jest": "^30.0.3",
+    "jest-environment-jsdom": "^30.0.2",
+    "react-test-renderer": "^19.1.0"
+  },
+  "dependencies": {
+    "turbo": "^1.12.4"
+  },
+  "optionalDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.47.0"
+  }
+}

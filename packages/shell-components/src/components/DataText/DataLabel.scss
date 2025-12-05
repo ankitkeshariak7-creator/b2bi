@@ -1,0 +1,54 @@
+.sfg--data-label {
+  .sfg--data-label--label-text {
+    font-weight: 400;
+    word-break: break-all;
+  }
+
+  .sfg--data-label--value {
+    font-weight: 600;
+    word-break: break-all;
+  }
+
+  &.sfg--data-label--horizontal {
+    display: inline-flex;
+    flex-direction: row;
+    .sfg--data-label--label-text {
+      padding-inline-end: 0.5rem;
+    }
+
+    .sfg--data-label--value {
+      padding-inline-end: 0.5rem;
+    }
+  }
+
+  &.sfg--data-label--vertical {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 1rem;
+  }
+
+  &.sfg--data-label--xs {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  &.sfg--data-label--sm {
+    font-size: 14px;
+    line-height: 18px;
+  }
+
+  &.sfg--data-label--md {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  &.sfg--data-label--lg {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  &.sfg--data-label--xl {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}
